@@ -47,7 +47,7 @@
             IsBackButtonVisible="Collapsed"
             IsPaneToggleButtonVisible="False"
             PaneDisplayMode="LeftMinimal"
-            SelectionChanged="NavigationView_SelectionChanged">
+            SelectionChanged="AppNavigationView_SelectionChanged">
             <NavigationView.MenuItems>
                 <NavigationViewItem
                     x:Name="MainAppNavigationViewItem"

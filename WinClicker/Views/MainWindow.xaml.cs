@@ -2,8 +2,8 @@ using Microsoft.UI;
 using Microsoft.UI.Windowing;
 using Microsoft.UI.Xaml;
 using Microsoft.UI.Xaml.Controls;
+using Microsoft.UI.Xaml.Media;
 using System;
-using System.IO;
 using System.Linq;
 using System.Runtime.InteropServices;
 using WinClicker.Services;
@@ -152,7 +152,7 @@ namespace WinClicker.Views
             AppNavigationView.IsPaneOpen = !AppNavigationView.IsPaneOpen;
         }
 
-        private void NavigationView_SelectionChanged(NavigationView sender, NavigationViewSelectionChangedEventArgs args)
+        private void AppNavigationView_SelectionChanged(NavigationView sender, NavigationViewSelectionChangedEventArgs args)
         {
             if (args.IsSettingsSelected)
             {
