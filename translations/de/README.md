@@ -48,7 +48,7 @@ _Bewahre bitte die mitgelieferten [`LICENSE.md`](../../LICENSE.md)‐ und [`THIR
 Du kannst RapidClicker mit [Homebrew](https://brew.sh/de) im Terminal installieren:
 
 ```bash
-brew install --cask --no-quarantine randomguy-2650/tap/rapidclicker
+brew install --cask randomguy-2650/tap/rapidclicker
 ```
 
 Erteile RapidClicker bei der ersten Verwendung auf Aufforderung die Berechtigung zur Steuerung deines Macs, damit die App Mausklicks simulieren kann. Du kannst dies unter **Systemeinstellungen > Datenschutz & Sicherheit > Gerätesteuerung und Datenzugriff** (oder **Bedienungshilfen** unter macOS 26 oder älter) aktivieren.
