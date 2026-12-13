@@ -21,6 +21,18 @@
 
 ## 📦 Installation
 
+### Windows
+
+#### Mit WinGet installieren
+
+Du kannst RapidClicker mit [WinGet](https://learn.microsoft.com/de-de/windows/package-manager/winget) in PowerShell installieren:
+
+```powershell
+winget install randomguy-2650.RapidClicker
+```
+
+#### Manuell installieren
+
 Gehe zur [RapidClicker Releases‐Seite](https://github.com/randomguy-2650/RapidClicker/releases), scrolle nach unten zum Abschnitt **Assets** und lade die `.zip`‐Datei herunter, die zu deiner Systemarchitektur passt (x64 oder ARM64).
 
 Entpacke den Inhalt in einen Ordner deiner Wahl und starte die darin enthaltene `RapidClicker.exe`. Wenn du eine SmartScreen‐Warnung erhältst, klicke auf **Weitere Informationen** und dann auf **Trotzdem ausführen**.
@@ -33,7 +45,7 @@ _Bewahre bitte die mitgelieferten [`LICENSE.md`](../../LICENSE.md)‐ und [`THIR
 
 #### Mit Homebrew installieren
 
-Du kannst RapidClicker mit [Homebrew](https://brew.sh/de) installieren:
+Du kannst RapidClicker mit [Homebrew](https://brew.sh/de) im Terminal installieren:
 
 ```bash
 brew install --cask --no-quarantine randomguy-2650/tap/rapidclicker
