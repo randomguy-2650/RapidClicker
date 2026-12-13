@@ -1,62 +1,71 @@
 <picture align="center">
     <img
-        src="./Assets/cover-image.png"
+        src="./assets/cover-image.png"
         alt=""
     />
 </picture>
 
-<h1 align="center">WinClicker</h1>
+<h1 align="center">RapidClicker</h1>
 
 <p align="center">
-    <strong>WinClicker</strong> is a high‐performance, lightweight autoclicker designed for Windows 10/11.
+    <strong>RapidClicker</strong> is a high‐performance, lightweight autoclicker designed for Windows and macOS.
 </p>
 
 <details>
     <summary>🌐 Choose language</summary>
     <ul>
-        <li><a href="./Translations/de/README.md">🇩🇪 Deutsch</a></li>
+        <li><a href="./translations/de/README.md">🇩🇪 Deutsch</a></li>
     </ul>
 </details>
 
 ## 📦 Installation
 
-Go to the [WinClicker Releases page](https://github.com/randomguy-2650/WinClicker/releases), scroll down to the **Assets** section and download the `.zip` file that matches your system architecture (x64 or ARM64).
+### Windows
 
-Extract the contents to a folder of your choice and run the `WinClicker.exe` file inside. If you get a SmartScreen warning, click **More info** and then click **Run anyway**.
+Go to the [RapidClicker Releases page](https://github.com/randomguy-2650/RapidClicker/releases), scroll down to the **Assets** section and download the `.zip` file that matches your system architecture (x64 or ARM64).
 
-This may not work if you use [Smart App Control](https://learn.microsoft.com/en-us/windows/apps/develop/smart-app-control/overview) or [AppLocker](https://learn.microsoft.com/en-us/windows/security/application-security/application-control/app-control-for-business/applocker/applocker-overview), have set enterprise settings or if your antivirus flagged the program (in this case, add the extracted folder to the antivirus’s blocklist).
+Extract the contents to a folder of your choice and run the `RapidClicker.exe` file inside. If you get a SmartScreen warning, click **More info** and then click **Run anyway**.
+
+This may not work if you use [Smart App Control](https://learn.microsoft.com/en-us/windows/apps/develop/smart-app-control/overview) or [AppLocker](https://learn.microsoft.com/en-us/windows/security/application-security/application-control/app-control-for-business/applocker/applocker-overview), have set enterprise settings or if your antivirus flagged the program (in this case, add the extracted folder to the antivirus’s allowlist).
 
 _Please keep the included [`LICENSE.md`](./LICENSE.md) and [`THIRD-PARTY-NOTICES.md`](./THIRD-PARTY-NOTICES.md) files in the folder with the application._
+
+### macOS
+
+#### Using Homebrew
+
+You can install RapidClicker using [Homebrew](https://brew.sh):
+
+```bash
+brew install --cask --no-quarantine randomguy-2650/tap/rapidclicker
+```
+
+When prompted on first use, grant RapidClicker permission to control your Mac so it can simulate mouse clicks. You can enable this in **System Settings > Privacy & Security > Device Control and Data Access** (or **Accessibility** on macOS 26 and earlier).
+
+#### Manual installation
+
+Go to the [RapidClicker Releases page](https://github.com/randomguy-2650/RapidClicker/releases), scroll down to the **Assets** section and download the `.dmg` file in the list (compatible with both Apple silicon and Intel).
+
+Open the downloaded `.dmg` file and drag **RapidClicker** into your **Applications** folder.
+
+Because RapidClicker is not notarised with an Apple Developer ID, macOS Gatekeeper may block it or report that the app is damaged on first launch. To allow it to open:
+
+1. Try opening **RapidClicker** from your **Applications** folder and dismiss the warning dialog.
+2. Open **System Settings > Privacy & Security**, scroll down to the **Security** section and click **Open Anyway** next to RapidClicker.
+
+Alternatively, you can remove the quarantine attribute directly in Terminal:
+
+```bash
+xattr -cr /Applications/RapidClicker.app
+```
+
+When prompted on first use, grant RapidClicker permission to control your Mac so it can simulate mouse clicks. You can enable this in **System Settings > Privacy & Security > Device Control and Data Access** (or **Accessibility** on macOS 26 and earlier).
 
 ## 💻 Supported operating systems
 
 - Windows 10, version 1809 (Build 17763) or later
 - Windows 11, version 21H2 (Build 22000) or later
-
-## 🛠️ Build from source
-
-**Prerequisites:**
-
-- Your computer must be running Windows 10 Build 17763, Windows 11 Build 22000 or later.
-- Your computer must have Visual Studio 2022 or later installed (see step 2 if you don’t already have it).
-
-Enable [Developer Mode](https://learn.microsoft.com/en-us/windows/advanced-settings/developer-mode) on your computer.
-
-Download and install [Visual Studio 2026](https://visualstudio.microsoft.com/downloads) (the Community edition is sufficient).
-
-Install the **WinUI application development** workload and check the latest Windows 11 SDK.
-
-![Screenshot of the “Modify” window in the Visual Studio Installer](./Assets/visual-studio-modify-window.png)
-
-Install the [XAML Styler](https://marketplace.visualstudio.com/items?itemName=TeamXavalon.XAMLStyler) extension from the Visual Studio Marketplace.
-
-Clone the WinClicker repository with Git:
-
-```bash
-git clone https://github.com/randomguy-2650/WinClicker.git
-```
-
-Open `WinClicker.slnx` in Visual Studio to build and run WinClicker.
+- macOS 14 (Sonoma) or later
 
 ## 🖊️ Style guide
 
@@ -71,4 +80,4 @@ Dependencies are subject to their respective licences and may or may not use the
 
 ---
 
-© 2026 randomguy-2650 and his contributors
+© 2026–present randomguy-2650 and his contributors

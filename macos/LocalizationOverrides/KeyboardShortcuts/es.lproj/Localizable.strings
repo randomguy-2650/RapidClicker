@@ -1,0 +1,10 @@
+"record_shortcut" = "Grabar función rápida";
+"press_shortcut" = "Pulsar función rápida…";
+"keyboard_shortcut_used_by_menu_item" = "Esta función rápida de teclado no se puede usar porque ya la utiliza el ítem de menú «%@».";
+"keyboard_shortcut_used_by_system" = "Esta función rápida de teclado no se puede usar porque ya la utiliza el sistema.";
+"keyboard_shortcuts_can_be_changed" = "La mayoría de las funciones rápidas de teclado del sistema se pueden cambiar en «Ajustes del Sistema > Teclado > Funciones rápidas de teclado».";
+"keyboard_shortcut_disallowed" = "La tecla Opción debe combinarse con Comando o Control.";
+"clear_shortcut" = "Borrar función rápida";
+"force_use_shortcut" = "Usar de todos modos";
+"ok" = "Aceptar";
+"space_key" = "Espacio";

@@ -1,0 +1,10 @@
+"record_shortcut" = "Registra abbreviazione";
+"press_shortcut" = "Premi abbreviazione…";
+"keyboard_shortcut_used_by_menu_item" = "Questa abbreviazione da tastiera non può essere utilizzata perché è già in uso dalla voce di menu “%@”.";
+"keyboard_shortcut_used_by_system" = "Questa abbreviazione da tastiera non può essere utilizzata perché è già un’abbreviazione di sistema.";
+"keyboard_shortcuts_can_be_changed" = "La maggior parte delle abbreviazioni da tastiera di sistema può essere modificata in “Impostazioni di Sistema > Tastiera > Abbreviazioni da tastiera”.";
+"keyboard_shortcut_disallowed" = "Il tasto Opzione deve essere combinato con il tasto Comando o Controllo.";
+"clear_shortcut" = "Cancella abbreviazione";
+"force_use_shortcut" = "Usa comunque";
+"ok" = "OK";
+"space_key" = "Spazio";

@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "lineLength": 80,
+    "indentation": {
+        "spaces": 4
+    },
+    "tabWidth": 4,
+    "respectsExistingLineBreaks": true,
+    "lineBreakBeforeEachArgument": true,
+    "lineBreakBeforeEachGenericRequirement": true,
+    "lineBreakBeforeControlFlowHeaders": false,
+    "lineBreakBeforeMultilineExpressionChain": true,
+    "prioritizeKeepingFunctionOutputTogether": true,
+    "indentConditionalCompilationBlocks": true,
+    "indentSwitchCaseLabels": false,
+    "spacesBeforeEndOfLineComments": 1,
+    "reflowMultilineStringLiterals": "never",
+    "rules": {
+        "UseSingleLinePropertyGetter": false,
+        "NoSingleLineStatements": false
+    }
+}

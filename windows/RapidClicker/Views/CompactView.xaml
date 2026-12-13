@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<winuiex:WindowEx
+    x:Class="RapidClicker.Views.CompactView"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:viewmodels="using:RapidClicker.ViewModels"
+    xmlns:winuiex="using:WinUIEx"
+    Title="RapidClicker"
+    Width="320"
+    Height="112"
+    IsAlwaysOnTop="True"
+    IsMaximizable="False"
+    IsMinimizable="False"
+    IsResizable="False"
+    mc:Ignorable="d">
+    <winuiex:WindowEx.SystemBackdrop>
+        <MicaBackdrop />
+    </winuiex:WindowEx.SystemBackdrop>
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="32" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+
+        <Grid Grid.Row="0">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto" />
+                <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>
+
+            <Button
+                x:Uid="AppTitleBar_StandardViewButton"
+                Grid.Column="0"
+                Command="{x:Bind ViewModel.ReturnToStandardViewCommand, Mode=OneWay}"
+                Style="{StaticResource TitleBarButtonStyle}">
+                <FontIcon FontSize="16" Glyph="&#xEE47;" />
+            </Button>
+
+            <Grid x:Name="TitleBarDragArea" Grid.Column="1" />
+        </Grid>
+
+        <Grid
+            x:Name="CompactContent"
+            Grid.Row="1"
+            Padding="16"
+            ColumnSpacing="8">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>
+
+            <Button
+                x:Name="StartButton"
+                Grid.Column="0"
+                Height="40"
+                HorizontalAlignment="Stretch"
+                VerticalAlignment="Center"
+                AutomationProperties.Name="{x:Bind StartButtonText.Text, Mode=OneWay}"
+                Command="{x:Bind ViewModel.StartClickingCommand}"
+                IsEnabled="{x:Bind ViewModel.IsNotClicking, Mode=OneWay}">
+                <StackPanel
+                    HorizontalAlignment="Center"
+                    Orientation="Horizontal"
+                    Spacing="8">
+                    <FontIcon FontSize="16" Glyph="&#xE768;" />
+                    <TextBlock
+                        x:Name="StartButtonText"
+                        x:Uid="Footer_StartButton"
+                        VerticalAlignment="Center" />
+                </StackPanel>
+            </Button>
+            <Button
+                x:Name="StopButton"
+                Grid.Column="1"
+                Height="40"
+                HorizontalAlignment="Stretch"
+                VerticalAlignment="Center"
+                AutomationProperties.Name="{x:Bind StopButtonText.Text, Mode=OneWay}"
+                Command="{x:Bind ViewModel.StopClickingCommand}"
+                IsEnabled="{x:Bind ViewModel.IsClicking, Mode=OneWay}">
+                <StackPanel
+                    HorizontalAlignment="Center"
+                    Orientation="Horizontal"
+                    Spacing="8">
+                    <FontIcon FontSize="16" Glyph="&#xE71A;" />
+                    <TextBlock
+                        x:Name="StopButtonText"
+                        x:Uid="Footer_StopButton"
+                        VerticalAlignment="Center" />
+                </StackPanel>
+            </Button>
+        </Grid>
+    </Grid>
+</winuiex:WindowEx>

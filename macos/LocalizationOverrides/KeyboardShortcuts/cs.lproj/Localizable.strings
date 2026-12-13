@@ -1,0 +1,10 @@
+"record_shortcut" = "Zaznamenat zkratku";
+"press_shortcut" = "Stiskněte zkratku…";
+"keyboard_shortcut_used_by_menu_item" = "Tuto klávesovou zkratku nelze použít, protože ji již používá položka nabídky „%@“.";
+"keyboard_shortcut_used_by_system" = "Tuto klávesovou zkratku nelze použít, protože ji již používá systém.";
+"keyboard_shortcuts_can_be_changed" = "Většinu systémových klávesových zkratek můžete změnit v „Nastavení systému > Klávesnice > Klávesové zkratky“.";
+"keyboard_shortcut_disallowed" = "Klávesu Option je nutné zkombinovat s klávesou Command nebo Control.";
+"clear_shortcut" = "Smazat zkratku";
+"force_use_shortcut" = "Přesto použít";
+"ok" = "OK";
+"space_key" = "Mezerník";

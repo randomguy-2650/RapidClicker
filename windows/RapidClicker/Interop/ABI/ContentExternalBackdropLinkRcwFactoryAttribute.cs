@@ -1,0 +1,16 @@
+// Copyright © DGP Studio. Licensed under the MIT License.
+
+using System.ComponentModel;
+
+#pragma warning disable IDE0130
+namespace ABI.Microsoft.UI.Content
+{
+    [EditorBrowsable(EditorBrowsableState.Never)]
+    internal sealed class ContentExternalBackdropLinkRcwFactoryAttribute : global::WinRT.WinRTImplementationTypeRcwFactoryAttribute
+    {
+        public override object CreateInstance(global::WinRT.IInspectable inspectable)
+        {
+            return new global::Microsoft.UI.Content.ContentExternalBackdropLink(inspectable.ObjRef);
+        }
+    }
+}

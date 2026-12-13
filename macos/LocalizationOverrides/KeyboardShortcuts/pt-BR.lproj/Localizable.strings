@@ -1,0 +1,10 @@
+"record_shortcut" = "Gravar atalho";
+"press_shortcut" = "Pressione o atalho…";
+"keyboard_shortcut_used_by_menu_item" = "Este atalho de teclado não pode ser usado porque já está sendo usado pelo item de menu “%@”.";
+"keyboard_shortcut_used_by_system" = "Este atalho de teclado não pode ser usado porque já está sendo usado pelo sistema.";
+"keyboard_shortcuts_can_be_changed" = "A maioria dos atalhos de teclado do sistema pode ser alterada em “Ajustes do Sistema > Teclado > Atalhos de Teclado”.";
+"keyboard_shortcut_disallowed" = "A tecla Option deve ser combinada com Command ou Control.";
+"clear_shortcut" = "Limpar atalho";
+"force_use_shortcut" = "Usar mesmo assim";
+"ok" = "OK";
+"space_key" = "Espaço";

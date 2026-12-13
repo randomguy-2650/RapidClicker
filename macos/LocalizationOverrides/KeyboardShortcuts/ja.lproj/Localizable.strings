@@ -1,0 +1,10 @@
+"record_shortcut" = "ショートカットを記録";
+"press_shortcut" = "ショートカットを入力…";
+"keyboard_shortcut_used_by_menu_item" = "このキーボードショートカットは、メニュー項目「%@」ですでに使用されているため使用できません。";
+"keyboard_shortcut_used_by_system" = "このキーボードショートカットは、システムですでに使用されているため使用できません。";
+"keyboard_shortcuts_can_be_changed" = "ほとんどのシステムキーボードショートカットは、「システム設定 > キーボード > キーボードショートカット」で変更できます。";
+"keyboard_shortcut_disallowed" = "Optionキーは、CommandキーまたはControlキーと組み合わせて使用する必要があります。";
+"clear_shortcut" = "ショートカットを消去";
+"force_use_shortcut" = "このまま使用";
+"ok" = "OK";
+"space_key" = "スペース";

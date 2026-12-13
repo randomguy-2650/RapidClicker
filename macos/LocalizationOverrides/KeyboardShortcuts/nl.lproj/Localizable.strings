@@ -1,0 +1,10 @@
+"record_shortcut" = "Toetscombinatie opnemen";
+"press_shortcut" = "Typ een toetscombinatie…";
+"keyboard_shortcut_used_by_menu_item" = "Deze toetscombinatie kan niet worden gebruikt, omdat deze al in gebruik is door het menu-onderdeel ‘%@’.";
+"keyboard_shortcut_used_by_system" = "Deze toetscombinatie kan niet worden gebruikt, omdat deze al door het systeem wordt gebruikt.";
+"keyboard_shortcuts_can_be_changed" = "De meeste systeemtoetscombinaties kunnen worden gewijzigd in ‘Systeeminstellingen > Toetsenbord > Toetscombinaties’.";
+"keyboard_shortcut_disallowed" = "De Option-toets moet worden gecombineerd met de Command- of Control-toets.";
+"clear_shortcut" = "Toetscombinatie wissen";
+"force_use_shortcut" = "Toch gebruiken";
+"ok" = "OK";
+"space_key" = "Spatie";

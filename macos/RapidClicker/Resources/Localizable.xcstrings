@@ -1,0 +1,628 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "© 2026–present randomguy-2650 and his contributors" : {
+      "comment" : "Copyright notice and version info notice string",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "© 2026–heute randomguy-2650 und Mitwirkende"
+          }
+        }
+      }
+    },
+    "About" : {
+      "comment" : "Settings section header grouping application details and licences",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Info"
+          }
+        }
+      }
+    },
+    "Appearance" : {
+      "comment" : "Settings section header grouping visual customisation settings",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erscheinungsbild"
+          }
+        }
+      }
+    },
+    "Click coordinates" : {
+      "comment" : "Text for the Click coordinates section",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klickkoordinaten"
+          }
+        }
+      }
+    },
+    "Click interval" : {
+      "comment" : "Text for the Click interval section",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klickintervall"
+          }
+        }
+      }
+    },
+    "Click options" : {
+      "comment" : "Text for the Click options section",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klickoptionen"
+          }
+        }
+      }
+    },
+    "Click position" : {
+      "comment" : "Screen reader name for the Click coordinates segmented picker",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klickposition"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Click position"
+          }
+        }
+      }
+    },
+    "Click repeat" : {
+      "comment" : "Header for the Click repeat radio buttons",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klickwiederholung"
+          }
+        }
+      }
+    },
+    "Click type" : {
+      "comment" : "Picker header for selecting single or double click action. In English, this must be kept in Sentence case.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klicktyp"
+          }
+        }
+      }
+    },
+    "Click Type" : {
+      "comment" : "Header for the Click type menu bar section visible under Clicker. In English, this must be kept in Title Case to be consistent with all other menu bar items.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klicktyp"
+          }
+        }
+      }
+    },
+    "Clicker" : {
+      "comment" : "Title for the Clicker menu in the menu bar",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klicker"
+          }
+        }
+      }
+    },
+    "Continuously" : {
+      "comment" : "Radio button content so the autoclicker clicks until you stop it manually",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fortlaufend"
+          }
+        }
+      }
+    },
+    "Current cursor position" : {
+      "comment" : "Segmented item to target the current cursor position",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mauszeigerposition"
+          }
+        }
+      }
+    },
+    "Custom coordinates" : {
+      "comment" : "Segmented item to set custom click coordinates",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Benutzerdefiniert"
+          }
+        }
+      }
+    },
+    "Custom count" : {
+      "comment" : "Radio button content to choose how many times the autoclicker should click",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Benutzerdefiniert"
+          }
+        }
+      }
+    },
+    "Custom repeat count" : {
+      "comment" : "Header for the Custom repeat count number field",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wiederholungsanzahl"
+          }
+        }
+      }
+    },
+    "Dependencies & references" : {
+      "comment" : "Settings card listing links to top‐level dependencies and references",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abhängigkeiten und Verweise"
+          }
+        }
+      }
+    },
+    "Double" : {
+      "comment" : "Picker option for a double‐click action",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Doppelklick"
+          }
+        }
+      }
+    },
+    "GitHub repository" : {
+      "comment" : "Settings card link to the GitHub repository. In English, this must be kept in Sentence case.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GitHub‐Repository"
+          }
+        }
+      }
+    },
+    "GitHub Repository" : {
+      "comment" : "Label for the GitHub repository menu bar item visible under Help. In English, this must be kept in Title Case to be consistent with all other menu bar items.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GitHub‐Repository"
+          }
+        }
+      }
+    },
+    "Hours" : {
+      "comment" : "Number field header for the Hours component of the click interval",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stunden"
+          }
+        }
+      }
+    },
+    "Left" : {
+      "comment" : "Picker option for left mouse button",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Links"
+          }
+        }
+      }
+    },
+    "Legal" : {
+      "comment" : "Settings card listing links to legal notices",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rechtliches"
+          }
+        }
+      }
+    },
+    "Maximum offset (in ms)" : {
+      "comment" : "Number field header for the Maximum offset component of the random offset. Please retain “(in ms)” in brackets.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Maximaler Versatz (in ms)"
+          }
+        }
+      }
+    },
+    "Maximum offset in milliseconds" : {
+      "comment" : "Screen reader name overriding the abbreviated text, keep fully expanded without “ms” unit abbreviation",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Maximaler Versatz in Millisekunden"
+          }
+        }
+      }
+    },
+    "Middle" : {
+      "comment" : "Picker option for middle mouse button",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mittel"
+          }
+        }
+      }
+    },
+    "Milliseconds" : {
+      "comment" : "Number field header for the Milliseconds component of the click interval",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Millisekunden"
+          }
+        }
+      }
+    },
+    "Minutes" : {
+      "comment" : "Number field header for the Minutes component of the click interval",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Minuten"
+          }
+        }
+      }
+    },
+    "MIT License" : {
+      "comment" : "Link text pointing to the software licensing details",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "MIT‐Lizenz"
+          }
+        }
+      }
+    },
+    "Mouse button" : {
+      "comment" : "Picker header for selecting which mouse button to use. In English, this must be kept in Sentence case.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Maustaste"
+          }
+        }
+      }
+    },
+    "Mouse Button" : {
+      "comment" : "Header for the Mouse button menu bar section visible under Clicker. In English, this must be kept in Title Case to be consistent with all other menu bar items.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Maustaste"
+          }
+        }
+      }
+    },
+    "Pick coordinates" : {
+      "comment" : "Button label to interactively pick screen coordinates. In English, this must be kept in Sentence case.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Koordinaten auswählen"
+          }
+        }
+      }
+    },
+    "Pick Coordinates" : {
+      "comment" : "Label for the Pick coordinates menu bar item visible under Clicker. In English, this must be kept in Title Case to be consistent with all other menu bar items.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Koordinaten auswählen"
+          }
+        }
+      }
+    },
+    "Random offset" : {
+      "comment" : "Header for the Random offset number field",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zufälliger Versatz"
+          }
+        }
+      }
+    },
+    "Report an issue on GitHub" : {
+      "comment" : "Settings card link to report an issue on GitHub. In English, this must be kept in Sentence case.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Problem auf GitHub melden"
+          }
+        }
+      }
+    },
+    "Report an Issue on GitHub" : {
+      "comment" : "Label for the Report an issue menu bar item visible under Help. In English, this must be kept in Title Case to be consistent with all other menu bar items. ",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Problem auf GitHub melden"
+          }
+        }
+      }
+    },
+    "Return to standard view" : {
+      "comment" : "Label for the Standard view toolbar item visible in the compact view. In English, this must be kept in Sentence case.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zurück zur Standardansicht"
+          }
+        }
+      }
+    },
+    "Return to Standard View" : {
+      "comment" : "Label for the Standard view menu bar item visible in the compact view under View. In English, this must be kept in Title Case to be consistent with all other menu bar items. ",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zurück zur Standardansicht"
+          }
+        }
+      }
+    },
+    "Right" : {
+      "comment" : "Picker option for right mouse button",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rechts"
+          }
+        }
+      }
+    },
+    "Seconds" : {
+      "comment" : "Number field header for the Seconds component of the click interval",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sekunden"
+          }
+        }
+      }
+    },
+    "Settings" : {
+      "comment" : "Label for the Settings toolbar item",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Einstellungen"
+          }
+        }
+      }
+    },
+    "Shortcuts" : {
+      "comment" : "Text for the Shortcuts section",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tastaturkurzbefehle"
+          }
+        }
+      }
+    },
+    "Single" : {
+      "comment" : "Picker option for a single‐click action",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Einfachklick"
+          }
+        }
+      }
+    },
+    "Start" : {
+      "comment" : "Main action button text to start the autoclicker",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Start"
+          }
+        }
+      }
+    },
+    "Start Clicking" : {
+      "comment" : "Label for the Start clicking menu bar item visible while the autoclicker isn’t clicking under Clicker. In English, this must be kept in Title Case to be consistent with all other menu bar items.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klicken starten"
+          }
+        }
+      }
+    },
+    "Stop" : {
+      "comment" : "Main action button text to stop the autoclicker.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stopp"
+          }
+        }
+      }
+    },
+    "Stop Clicking" : {
+      "comment" : "Label for the Stop clicking menu bar item visible while the autoclicker is clicking under Clicker. In English, this must be kept in Title Case to be consistent with all other menu bar items.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klicken stoppen"
+          }
+        }
+      }
+    },
+    "Switch to compact view" : {
+      "comment" : "Label for the Compact view toolbar item. In English, this must be kept in Sentence case.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zur Kompaktansicht wechseln"
+          }
+        }
+      }
+    },
+    "Switch to Compact View" : {
+      "comment" : "Label for the Compact view menu bar item under View. In English, this must be kept in Title Case to be consistent with all other menu bar items.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zur Kompaktansicht wechseln"
+          }
+        }
+      }
+    },
+    "Teleport cursor" : {
+      "comment" : "Button label to verify coordinate selection. In English, this must be kept in Sentence case.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Position testen"
+          }
+        }
+      }
+    },
+    "Teleport Cursor" : {
+      "comment" : "Label for the Teleport cursor menu bar item visible under Clicker. In English, this must be kept in Title Case to be consistent with all other menu bar items.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Position testen"
+          }
+        }
+      }
+    },
+    "Third‐party notices" : {
+      "comment" : "Link text pointing to the third‐party licences",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Drittanbieter‐Lizenzen"
+          }
+        }
+      }
+    },
+    "Toggle autoclicker" : {
+      "comment" : "Shortcut recorder label to start or stop the autoclicker",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Autoklicker umschalten"
+          }
+        }
+      }
+    },
+    "Unknown" : {
+      "comment" : "Fallback label for the version info string in Settings",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unbekannt"
+          }
+        }
+      }
+    },
+    "X coordinate" : {
+      "comment" : "Number field header for the horizontal X screen coordinate",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "X‐Koordinate"
+          }
+        }
+      }
+    },
+    "Y coordinate" : {
+      "comment" : "Number field header for the vertical Y screen coordinate",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Y‐Koordinate"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.3"
+}

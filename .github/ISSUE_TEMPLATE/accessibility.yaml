@@ -1,12 +1,12 @@
 name: Accessibility report ♿
-description: Create a accessibility report to help us fix an accessibility issue in WinClicker.
+description: Create a accessibility report to help us fix an accessibility issue in RapidClicker.
 title: "♿ Accessibility: "
 labels: ["🐛 bug", "♿ accessibility"]
 body:
     - type: markdown
       attributes:
           value: |
-              Thanks for taking the time to report an accessibility issue in WinClicker.
+              Thanks for taking the time to report an accessibility issue in RapidClicker.
               An accessibility issue is a demonstrable problem that limits the ease of use of the app for users that need assistive technologies.
               Wrong category? Go back and choose a different template.
 
@@ -28,8 +28,8 @@ body:
           description: |
               Provide step‐by‐step instructions so we can reliably reproduce the issue.
           placeholder: |
-              1. Start the NVDA screen reader.
-              2. Open the WinClicker program.
+              1. Start VoiceOver or NVDA.
+              2. Open RapidClicker.
               3. Click the **Click coordinates** expander button.
               4. Focus the **Pick coordinates** icon button inside the expander with the keyboard.
       validations:
@@ -67,11 +67,11 @@ body:
           required: false
 
     - type: input
-      id: winclicker-version
+      id: rapidclicker-version
       attributes:
-          label: 🔢 WinClicker version
-          description: Issues will be disregarded on unsupported versions of WinClicker.
-          placeholder: WinClicker v2.1.0
+          label: 🔢 RapidClicker version
+          description: Issues will be disregarded on unsupported versions of RapidClicker.
+          placeholder: RapidClicker v3.0.0
       validations:
           required: true
 
@@ -82,6 +82,10 @@ body:
           options:
               - Windows 11
               - Windows 10
+              - macOS 27 (Golden Gate)
+              - macOS 26 (Tahoe)
+              - macOS 15 (Sequoia)
+              - macOS 14 (Sonoma)
       validations:
           required: true
 
@@ -89,7 +93,7 @@ body:
       id: os-version
       attributes:
           label: 💻🔢 Operating system version
-          placeholder: Version 26H2 (Build 26300.9550)
+          placeholder: Version 26H2 (Build 26300.9550) or macOS 27.2.1
       validations:
           required: true
 

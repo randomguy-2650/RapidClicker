@@ -1,0 +1,10 @@
+"record_shortcut" = "Nagraj skrót";
+"press_shortcut" = "Naciśnij skrót…";
+"keyboard_shortcut_used_by_menu_item" = "Tego skrótu klawiszowego nie można użyć, ponieważ jest już używany przez pozycję menu „%@”.";
+"keyboard_shortcut_used_by_system" = "Tego skrótu klawiszowego nie można użyć, ponieważ jest już używany przez system.";
+"keyboard_shortcuts_can_be_changed" = "Większość systemowych skrótów klawiszowych można zmienić w „Ustawienia systemowe > Klawiatura > Skróty klawiszowe”.";
+"keyboard_shortcut_disallowed" = "Klawisz Option musi być używany razem z klawiszem Command lub Control.";
+"clear_shortcut" = "Wyczyść skrót";
+"force_use_shortcut" = "Użyj mimo to";
+"ok" = "OK";
+"space_key" = "Spacja";

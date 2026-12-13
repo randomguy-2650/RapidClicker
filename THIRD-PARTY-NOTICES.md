@@ -2,19 +2,11 @@
 
 This project incorporates components from the following third‐party projects. The full text of their respective licences is provided below.
 
-## Top‐level packages
+## Windows version of RapidClicker
 
-### `CommunityToolkit.Mvvm` (8.4.2)
+### Top‐level packages
 
-Copyright © .NET Foundation and contributors. All rights reserved.
-
-Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the “Software”), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
-
-### `CommunityToolkit.WinUI.Controls.Segmented` (8.2.251219)
+#### `CommunityToolkit.Mvvm` (8.4.2)
 
 Copyright © .NET Foundation and contributors. All rights reserved.
 
@@ -24,7 +16,7 @@ The above copyright notice and this permission notice shall be included in all c
 
 THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
-### `CommunityToolkit.WinUI.Controls.SettingsControls` (8.2.251219)
+#### `CommunityToolkit.WinUI.Behaviors` (8.2.251219)
 
 Copyright © .NET Foundation and contributors. All rights reserved.
 
@@ -34,7 +26,7 @@ The above copyright notice and this permission notice shall be included in all c
 
 THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
-### `Microsoft.NET.ILLink.Tasks` (10.0.12)
+#### `CommunityToolkit.WinUI.Controls.Segmented` (8.2.251219)
 
 Copyright © .NET Foundation and contributors. All rights reserved.
 
@@ -44,7 +36,17 @@ The above copyright notice and this permission notice shall be included in all c
 
 THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
-### `Microsoft.WindowsAppSDK` (2.5.1)
+#### `CommunityToolkit.WinUI.Controls.SettingsControls` (8.2.251219)
+
+Copyright © .NET Foundation and contributors. All rights reserved.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the “Software”), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+#### `Microsoft.WindowsAppSDK` (2.7.0)
 
 Copyright © Microsoft Corporation
 
@@ -54,7 +56,7 @@ The above copyright notice and this permission notice shall be included in all c
 
 THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
-### `Microsoft.Xaml.Behaviors.WinUI.Managed` (3.0.1)
+#### `Microsoft.Xaml.Behaviors.WinUI.Managed` (3.0.1)
 
 Copyright © 2015 Microsoft Corporation
 
@@ -64,7 +66,7 @@ The above copyright notice and this permission notice shall be included in all c
 
 THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
-### `WinUIEx` (2.9.3)
+#### `WinUIEx` (2.9.3)
 
 Copyright © 2021 Morten Nielsen
 
@@ -74,19 +76,9 @@ The above copyright notice and this permission notice shall be included in all c
 
 THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
-## Transitive packages
+### Transitive packages
 
-### `CommunityToolkit.Common` (8.2.1)
-
-Copyright © .NET Foundation and contributors. All rights reserved.
-
-Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the “Software”), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
-
-### `CommunityToolkit.WinUI.Extensions` (8.2.251219)
+#### `CommunityToolkit.Common` (8.2.1)
 
 Copyright © .NET Foundation and contributors. All rights reserved.
 
@@ -96,7 +88,7 @@ The above copyright notice and this permission notice shall be included in all c
 
 THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
-### `CommunityToolkit.WinUI.Helpers` (8.2.251219)
+#### `CommunityToolkit.WinUI.Animations` (8.2.251219)
 
 Copyright © .NET Foundation and contributors. All rights reserved.
 
@@ -106,7 +98,7 @@ The above copyright notice and this permission notice shall be included in all c
 
 THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
-### `CommunityToolkit.WinUI.Triggers` (8.2.251219)
+#### `CommunityToolkit.WinUI.Extensions` (8.2.251219)
 
 Copyright © .NET Foundation and contributors. All rights reserved.
 
@@ -116,7 +108,27 @@ The above copyright notice and this permission notice shall be included in all c
 
 THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
-### `Microsoft.Web.WebView2` (1.0.3719.77)
+#### `CommunityToolkit.WinUI.Helpers` (8.2.251219)
+
+Copyright © .NET Foundation and contributors. All rights reserved.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the “Software”), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+#### `CommunityToolkit.WinUI.Triggers` (8.2.251219)
+
+Copyright © .NET Foundation and contributors. All rights reserved.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the “Software”), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+#### `Microsoft.Web.WebView2` (1.0.3719.77)
 
 Copyright © Microsoft Corporation. All rights reserved.
 
@@ -128,11 +140,11 @@ Redistribution and use in source and binary forms, with or without modification,
 
 THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS “AS IS” AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
-### `Microsoft.Windows.AI.MachineLearning` (2.1.74)
+#### `Microsoft.Windows.AI.MachineLearning` (2.5.96)
 
-#### MICROSOFT SOFTWARE LICENSE TERMS
+##### MICROSOFT SOFTWARE LICENSE TERMS
 
-##### Microsoft Windows ML Runtime
+###### Microsoft Windows ML Runtime
 
 IF YOU LIVE IN (OR ARE A BUSINESS WITH A PRINCIPAL PLACE OF BUSINESS IN) THE UNITED STATES, PLEASE READ THE “BINDING ARBITRATION AND CLASS ACTION WAIVER” SECTION BELOW. IT AFFECTS HOW DISPUTES ARE RESOLVED.
 
@@ -176,6 +188,7 @@ These license terms are an agreement between you and Microsoft Corporation (or o
                     <li>
                         Any files that are binplaced with your application by the <code>WindowsAppSDK</code> NuGet package are, by definition, permitted to be redistributed. This applies to both framework package dependent and self-contained deployments.
                     </li>
+                    <li>
                         Image Library. You may copy and distribute images, graphics, and animations in the Image Library as described in the software documentation; and
                     </li>
                     <li>
@@ -283,11 +296,11 @@ This limitation applies to (a) anything related to the software, services, conte
 
 It also applies even if Microsoft knew or should have known about the possibility of the damages. The above limitation or exclusion may not apply to you because your state, province, or country may not allow the exclusion or limitation of incidental, consequential, or other damages.
 
-### `Microsoft.WindowsAppSDK.AI` (2.5.5)
+#### `Microsoft.WindowsAppSDK.AI` (2.7.0)
 
-#### MICROSOFT SOFTWARE LICENSE TERMS
+##### MICROSOFT SOFTWARE LICENSE TERMS
 
-##### MICROSOFT WINDOWS APP SDK
+###### MICROSOFT WINDOWS APP SDK
 
 IF YOU LIVE IN (OR ARE A BUSINESS WITH A PRINCIPAL PLACE OF BUSINESS IN) THE UNITED STATES, PLEASE READ THE “BINDING ARBITRATION AND CLASS ACTION WAIVER” SECTION BELOW. IT AFFECTS HOW DISPUTES ARE RESOLVED.
 
@@ -331,6 +344,7 @@ These license terms are an agreement between you and Microsoft Corporation (or o
                     <li>
                         Any files that are binplaced with your application by the <code>WindowsAppSDK</code> NuGet package are, by definition, permitted to be redistributed. This applies to both framework package dependent and self-contained deployments.
                     </li>
+                    <li>
                         Image Library. You may copy and distribute images, graphics, and animations in the Image Library as described in the software documentation; and
                     </li>
                     <li>
@@ -438,11 +452,11 @@ This limitation applies to (a) anything related to the software, services, conte
 
 It also applies even if Microsoft knew or should have known about the possibility of the damages. The above limitation or exclusion may not apply to you because your state, province, or country may not allow the exclusion or limitation of incidental, consequential, or other damages.
 
-### `Microsoft.WindowsAppSDK.Base` (2.0.4)
+#### `Microsoft.WindowsAppSDK.Base` (2.7.0)
 
-#### MICROSOFT SOFTWARE LICENSE TERMS
+##### MICROSOFT SOFTWARE LICENSE TERMS
 
-##### MICROSOFT WINDOWS APP SDK
+###### MICROSOFT WINDOWS APP SDK
 
 IF YOU LIVE IN (OR ARE A BUSINESS WITH A PRINCIPAL PLACE OF BUSINESS IN) THE UNITED STATES, PLEASE READ THE “BINDING ARBITRATION AND CLASS ACTION WAIVER” SECTION BELOW. IT AFFECTS HOW DISPUTES ARE RESOLVED.
 
@@ -486,6 +500,7 @@ These license terms are an agreement between you and Microsoft Corporation (or o
                     <li>
                         Any files that are binplaced with your application by the <code>WindowsAppSDK</code> NuGet package are, by definition, permitted to be redistributed. This applies to both framework package dependent and self-contained deployments.
                     </li>
+                    <li>
                         Image Library. You may copy and distribute images, graphics, and animations in the Image Library as described in the software documentation; and
                     </li>
                     <li>
@@ -593,11 +608,11 @@ This limitation applies to (a) anything related to the software, services, conte
 
 It also applies even if Microsoft knew or should have known about the possibility of the damages. The above limitation or exclusion may not apply to you because your state, province, or country may not allow the exclusion or limitation of incidental, consequential, or other damages.
 
-### `Microsoft.WindowsAppSDK.DWrite` (2.1.0)
+#### `Microsoft.WindowsAppSDK.DWrite` (2.7.0)
 
-#### MICROSOFT SOFTWARE LICENSE TERMS
+##### MICROSOFT SOFTWARE LICENSE TERMS
 
-##### MICROSOFT WINDOWS APP SDK
+###### MICROSOFT WINDOWS APP SDK
 
 IF YOU LIVE IN (OR ARE A BUSINESS WITH A PRINCIPAL PLACE OF BUSINESS IN) THE UNITED STATES, PLEASE READ THE “BINDING ARBITRATION AND CLASS ACTION WAIVER” SECTION BELOW. IT AFFECTS HOW DISPUTES ARE RESOLVED.
 
@@ -641,6 +656,7 @@ These license terms are an agreement between you and Microsoft Corporation (or o
                     <li>
                         Any files that are binplaced with your application by the <code>WindowsAppSDK</code> NuGet package are, by definition, permitted to be redistributed. This applies to both framework package dependent and self-contained deployments.
                     </li>
+                    <li>
                         Image Library. You may copy and distribute images, graphics, and animations in the Image Library as described in the software documentation; and
                     </li>
                     <li>
@@ -748,11 +764,11 @@ This limitation applies to (a) anything related to the software, services, conte
 
 It also applies even if Microsoft knew or should have known about the possibility of the damages. The above limitation or exclusion may not apply to you because your state, province, or country may not allow the exclusion or limitation of incidental, consequential, or other damages.
 
-### `Microsoft.WindowsAppSDK.Foundation` (2.3.12)
+#### `Microsoft.WindowsAppSDK.Foundation` (2.7.0)
 
-#### MICROSOFT SOFTWARE LICENSE TERMS
+##### MICROSOFT SOFTWARE LICENSE TERMS
 
-##### MICROSOFT WINDOWS APP SDK
+###### MICROSOFT WINDOWS APP SDK
 
 IF YOU LIVE IN (OR ARE A BUSINESS WITH A PRINCIPAL PLACE OF BUSINESS IN) THE UNITED STATES, PLEASE READ THE “BINDING ARBITRATION AND CLASS ACTION WAIVER” SECTION BELOW. IT AFFECTS HOW DISPUTES ARE RESOLVED.
 
@@ -796,6 +812,7 @@ These license terms are an agreement between you and Microsoft Corporation (or o
                     <li>
                         Any files that are binplaced with your application by the <code>WindowsAppSDK</code> NuGet package are, by definition, permitted to be redistributed. This applies to both framework package dependent and self-contained deployments.
                     </li>
+                    <li>
                         Image Library. You may copy and distribute images, graphics, and animations in the Image Library as described in the software documentation; and
                     </li>
                     <li>
@@ -903,11 +920,11 @@ This limitation applies to (a) anything related to the software, services, conte
 
 It also applies even if Microsoft knew or should have known about the possibility of the damages. The above limitation or exclusion may not apply to you because your state, province, or country may not allow the exclusion or limitation of incidental, consequential, or other damages.
 
-### `Microsoft.WindowsAppSDK.InteractiveExperiences` (2.1.9)
+#### `Microsoft.WindowsAppSDK.InteractiveExperiences` (2.7.0)
 
-#### MICROSOFT SOFTWARE LICENSE TERMS
+##### MICROSOFT SOFTWARE LICENSE TERMS
 
-##### MICROSOFT WINDOWS APP SDK
+###### MICROSOFT WINDOWS APP SDK
 
 IF YOU LIVE IN (OR ARE A BUSINESS WITH A PRINCIPAL PLACE OF BUSINESS IN) THE UNITED STATES, PLEASE READ THE “BINDING ARBITRATION AND CLASS ACTION WAIVER” SECTION BELOW. IT AFFECTS HOW DISPUTES ARE RESOLVED.
 
@@ -951,6 +968,7 @@ These license terms are an agreement between you and Microsoft Corporation (or o
                     <li>
                         Any files that are binplaced with your application by the <code>WindowsAppSDK</code> NuGet package are, by definition, permitted to be redistributed. This applies to both framework package dependent and self-contained deployments.
                     </li>
+                    <li>
                         Image Library. You may copy and distribute images, graphics, and animations in the Image Library as described in the software documentation; and
                     </li>
                     <li>
@@ -1058,13 +1076,13 @@ This limitation applies to (a) anything related to the software, services, conte
 
 It also applies even if Microsoft knew or should have known about the possibility of the damages. The above limitation or exclusion may not apply to you because your state, province, or country may not allow the exclusion or limitation of incidental, consequential, or other damages.
 
-### `Microsoft.WindowsAppSDK.ML` (2.1.94)
+#### `Microsoft.WindowsAppSDK.ML` (2.7.0)
 
-#### MICROSOFT SOFTWARE LICENSE TERMS
+##### MICROSOFT SOFTWARE LICENSE TERMS
 
-##### 1. MICROSOFT WINDOWS APP SDK
+###### 1. MICROSOFT WINDOWS APP SDK
 
-##### 2. WINDOWS MACHINE LEARNING (ML)
+###### 2. WINDOWS MACHINE LEARNING (ML)
 
 IF YOU LIVE IN (OR ARE A BUSINESS WITH A PRINCIPAL PLACE OF BUSINESS IN) THE UNITED STATES, PLEASE READ THE “BINDING ARBITRATION AND CLASS ACTION WAIVER” SECTION BELOW. IT AFFECTS HOW DISPUTES ARE RESOLVED.
 
@@ -1108,6 +1126,7 @@ These license terms are an agreement between you and Microsoft Corporation (or o
                     <li>
                         Any files that are binplaced with your application by the <code>WindowsAppSDK</code> NuGet package are, by definition, permitted to be redistributed. This applies to both framework package dependent and self-contained deployments.
                     </li>
+                    <li>
                         Image Library. You may copy and distribute images, graphics, and animations in the Image Library as described in the software documentation; and
                     </li>
                     <li>
@@ -1215,11 +1234,11 @@ This limitation applies to (a) anything related to the software, services, conte
 
 It also applies even if Microsoft knew or should have known about the possibility of the damages. The above limitation or exclusion may not apply to you because your state, province, or country may not allow the exclusion or limitation of incidental, consequential, or other damages.
 
-### `Microsoft.WindowsAppSDK.Runtime` (2.5.1)
+#### `Microsoft.WindowsAppSDK.Runtime` (2.7.0)
 
-#### MICROSOFT SOFTWARE LICENSE TERMS
+##### MICROSOFT SOFTWARE LICENSE TERMS
 
-##### MICROSOFT WINDOWS APP SDK
+###### MICROSOFT WINDOWS APP SDK
 
 IF YOU LIVE IN (OR ARE A BUSINESS WITH A PRINCIPAL PLACE OF BUSINESS IN) THE UNITED STATES, PLEASE READ THE “BINDING ARBITRATION AND CLASS ACTION WAIVER” SECTION BELOW. IT AFFECTS HOW DISPUTES ARE RESOLVED.
 
@@ -1263,6 +1282,7 @@ These license terms are an agreement between you and Microsoft Corporation (or o
                     <li>
                         Any files that are binplaced with your application by the <code>WindowsAppSDK</code> NuGet package are, by definition, permitted to be redistributed. This applies to both framework package dependent and self-contained deployments.
                     </li>
+                    <li>
                         Image Library. You may copy and distribute images, graphics, and animations in the Image Library as described in the software documentation; and
                     </li>
                     <li>
@@ -1370,11 +1390,11 @@ This limitation applies to (a) anything related to the software, services, conte
 
 It also applies even if Microsoft knew or should have known about the possibility of the damages. The above limitation or exclusion may not apply to you because your state, province, or country may not allow the exclusion or limitation of incidental, consequential, or other damages.
 
-### `Microsoft.WindowsAppSDK.Search` (2.5.5)
+#### `Microsoft.WindowsAppSDK.Search` (2.7.0)
 
-#### MICROSOFT SOFTWARE LICENSE TERMS
+##### MICROSOFT SOFTWARE LICENSE TERMS
 
-##### MICROSOFT WINDOWS APP SDK
+###### MICROSOFT WINDOWS APP SDK
 
 IF YOU LIVE IN (OR ARE A BUSINESS WITH A PRINCIPAL PLACE OF BUSINESS IN) THE UNITED STATES, PLEASE READ THE “BINDING ARBITRATION AND CLASS ACTION WAIVER” SECTION BELOW. IT AFFECTS HOW DISPUTES ARE RESOLVED.
 
@@ -1418,6 +1438,7 @@ These license terms are an agreement between you and Microsoft Corporation (or o
                     <li>
                         Any files that are binplaced with your application by the <code>WindowsAppSDK</code> NuGet package are, by definition, permitted to be redistributed. This applies to both framework package dependent and self-contained deployments.
                     </li>
+                    <li>
                         Image Library. You may copy and distribute images, graphics, and animations in the Image Library as described in the software documentation; and
                     </li>
                     <li>
@@ -1525,11 +1546,11 @@ This limitation applies to (a) anything related to the software, services, conte
 
 It also applies even if Microsoft knew or should have known about the possibility of the damages. The above limitation or exclusion may not apply to you because your state, province, or country may not allow the exclusion or limitation of incidental, consequential, or other damages.
 
-### `Microsoft.WindowsAppSDK.Widgets` (2.0.5)
+#### `Microsoft.WindowsAppSDK.Widgets` (2.7.0)
 
-#### MICROSOFT SOFTWARE LICENSE TERMS
+##### MICROSOFT SOFTWARE LICENSE TERMS
 
-##### MICROSOFT WINDOWS APP SDK
+###### MICROSOFT WINDOWS APP SDK
 
 IF YOU LIVE IN (OR ARE A BUSINESS WITH A PRINCIPAL PLACE OF BUSINESS IN) THE UNITED STATES, PLEASE READ THE “BINDING ARBITRATION AND CLASS ACTION WAIVER” SECTION BELOW. IT AFFECTS HOW DISPUTES ARE RESOLVED.
 
@@ -1573,6 +1594,7 @@ These license terms are an agreement between you and Microsoft Corporation (or o
                     <li>
                         Any files that are binplaced with your application by the <code>WindowsAppSDK</code> NuGet package are, by definition, permitted to be redistributed. This applies to both framework package dependent and self-contained deployments.
                     </li>
+                    <li>
                         Image Library. You may copy and distribute images, graphics, and animations in the Image Library as described in the software documentation; and
                     </li>
                     <li>
@@ -1680,11 +1702,11 @@ This limitation applies to (a) anything related to the software, services, conte
 
 It also applies even if Microsoft knew or should have known about the possibility of the damages. The above limitation or exclusion may not apply to you because your state, province, or country may not allow the exclusion or limitation of incidental, consequential, or other damages.
 
-### `Microsoft.WindowsAppSDK.WinUI` (2.3.9)
+#### `Microsoft.WindowsAppSDK.WinUI` (2.7.0)
 
-#### MICROSOFT SOFTWARE LICENSE TERMS
+##### MICROSOFT SOFTWARE LICENSE TERMS
 
-##### MICROSOFT WINDOWS APP SDK
+###### MICROSOFT WINDOWS APP SDK
 
 IF YOU LIVE IN (OR ARE A BUSINESS WITH A PRINCIPAL PLACE OF BUSINESS IN) THE UNITED STATES, PLEASE READ THE “BINDING ARBITRATION AND CLASS ACTION WAIVER” SECTION BELOW. IT AFFECTS HOW DISPUTES ARE RESOLVED.
 
@@ -1728,6 +1750,7 @@ These license terms are an agreement between you and Microsoft Corporation (or o
                     <li>
                         Any files that are binplaced with your application by the <code>WindowsAppSDK</code> NuGet package are, by definition, permitted to be redistributed. This applies to both framework package dependent and self-contained deployments.
                     </li>
+                    <li>
                         Image Library. You may copy and distribute images, graphics, and animations in the Image Library as described in the software documentation; and
                     </li>
                     <li>
@@ -1835,9 +1858,21 @@ This limitation applies to (a) anything related to the software, services, conte
 
 It also applies even if Microsoft knew or should have known about the possibility of the damages. The above limitation or exclusion may not apply to you because your state, province, or country may not allow the exclusion or limitation of incidental, consequential, or other damages.
 
-### `System.Numerics.Tensors` (9.0.0)
+#### `System.Numerics.Tensors` (9.0.0)
 
 Copyright © .NET Foundation and contributors. All rights reserved.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the “Software”), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+## macOS version of RapidClicker
+
+### `KeyboardShortcuts` (3.1.0)
+
+Copyright © Sindre Sorhus <sindresorhus@gmail.com> (https://sindresorhus.com)
 
 Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the “Software”), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
 

@@ -1,0 +1,10 @@
+"record_shortcut" = "Enregistrer le raccourci";
+"press_shortcut" = "Saisir un raccourci…";
+"keyboard_shortcut_used_by_menu_item" = "Ce raccourci clavier ne peut pas être utilisé, car il est déjà utilisé par l’élément de menu « %@ ».";
+"keyboard_shortcut_used_by_system" = "Ce raccourci clavier ne peut pas être utilisé, car il est déjà utilisé par le système.";
+"keyboard_shortcuts_can_be_changed" = "La plupart des raccourcis clavier système peuvent être modifiés dans « Réglages Système > Clavier > Raccourcis clavier ».";
+"keyboard_shortcut_disallowed" = "La touche Option doit être combinée avec la touche Commande ou la touche Contrôle.";
+"clear_shortcut" = "Effacer le raccourci";
+"force_use_shortcut" = "Utiliser quand même";
+"ok" = "OK";
+"space_key" = "Espace";

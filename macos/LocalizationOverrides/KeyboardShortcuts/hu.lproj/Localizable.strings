@@ -1,0 +1,10 @@
+"record_shortcut" = "Billentyűparancs rögzítése";
+"press_shortcut" = "Nyomja meg a billentyűparancsot…";
+"keyboard_shortcut_used_by_menu_item" = "Ez a billentyűparancs nem használható, mert már a(z) „%@” menüelem használja.";
+"keyboard_shortcut_used_by_system" = "Ez a billentyűparancs nem használható, mert már egy rendszerszintű billentyűparancs.";
+"keyboard_shortcuts_can_be_changed" = "A legtöbb rendszerszintű billentyűparancs a „Rendszerbeállítások > Billentyűzet > Billentyűparancsok” menüben módosítható.";
+"keyboard_shortcut_disallowed" = "Az Option billentyűt a Command vagy a Control billentyűvel együtt kell használni.";
+"clear_shortcut" = "Billentyűparancs törlése";
+"force_use_shortcut" = "Használat mindenképp";
+"ok" = "OK";
+"space_key" = "Szóköz";

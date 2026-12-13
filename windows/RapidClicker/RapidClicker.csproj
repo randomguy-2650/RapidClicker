@@ -1,0 +1,71 @@
+<Project Sdk="Microsoft.NET.Sdk">
+    <PropertyGroup>
+        <OutputType>WinExe</OutputType>
+        <UseWinUI>true</UseWinUI>
+        <RootNamespace>RapidClicker</RootNamespace>
+        <TargetFramework>net10.0-windows10.0.19041.0</TargetFramework>
+        <TargetPlatformMinVersion>10.0.17763.0</TargetPlatformMinVersion>
+        <LangVersion>preview</LangVersion>
+        <Nullable>enable</Nullable>
+        <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+        <Version>3.0.0</Version>
+        <FileVersion>3.0.0.0</FileVersion>
+        <AssemblyVersion>3.0.0.0</AssemblyVersion>
+        <Company>RapidClicker</Company>
+        <Product>RapidClicker</Product>
+        <Description>RapidClicker is a high‐performance, lightweight autoclicker designed for Windows and macOS.</Description>
+        <Copyright>© 2026–present randomguy-2650 and his contributors</Copyright>
+        <AssemblyTitle>RapidClicker</AssemblyTitle>
+        <DefaultLanguage>en</DefaultLanguage>
+        <SatelliteResourceLanguages>en;en-GB;de</SatelliteResourceLanguages>
+        <ApplicationIcon>Assets\appicon.ico</ApplicationIcon>
+        <ApplicationManifest>app.manifest</ApplicationManifest>
+        <WindowsPackageType>None</WindowsPackageType>
+        <WindowsAppSDKSelfContained>true</WindowsAppSDKSelfContained>
+        <SelfContained>true</SelfContained>
+        <Platforms>x64;ARM64</Platforms>
+        <RuntimeIdentifiers>win-x64;win-arm64</RuntimeIdentifiers>
+        <PublishProfile>win-$(Platform).pubxml</PublishProfile>
+        <PublishSingleFile>true</PublishSingleFile>
+        <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
+        <EnableMsixTooling>true</EnableMsixTooling>
+    </PropertyGroup>
+
+    <PropertyGroup>
+        <PublishReadyToRun Condition="'$(Configuration)' == 'Debug'">False</PublishReadyToRun>
+        <PublishReadyToRun Condition="'$(Configuration)' != 'Debug'">True</PublishReadyToRun>
+        <PublishTrimmed Condition="'$(Configuration)' == 'Debug'">False</PublishTrimmed>
+        <PublishTrimmed Condition="'$(Configuration)' != 'Debug'">True</PublishTrimmed>
+        <PublishAot Condition="'$(Configuration)' == 'Debug'">False</PublishAot>
+        <PublishAot Condition="'$(Configuration)' != 'Debug'">True</PublishAot>
+        <IncludeNativeLibrariesForSelfExtract Condition="'$(Configuration)' != 'Debug'">true</IncludeNativeLibrariesForSelfExtract>
+        <IncludeAllContentForSelfExtract Condition="'$(Configuration)' != 'Debug'">true</IncludeAllContentForSelfExtract>
+        <DebugSymbols Condition="'$(Configuration)' != 'Debug'">false</DebugSymbols>
+        <DebugType Condition="'$(Configuration)' != 'Debug'">none</DebugType>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.2" />
+        <PackageReference Include="CommunityToolkit.WinUI.Behaviors" Version="8.2.251219" />
+        <PackageReference Include="CommunityToolkit.WinUI.Controls.Segmented" Version="8.2.251219" />
+        <PackageReference Include="CommunityToolkit.WinUI.Controls.SettingsControls" Version="8.2.251219" />
+        <PackageReference Include="Microsoft.Windows.SDK.BuildTools" Version="10.0.28000.3231" />
+        <PackageReference Include="Microsoft.WindowsAppSDK" Version="2.7.0" />
+        <PackageReference Include="Microsoft.Xaml.Behaviors.WinUI.Managed" Version="3.0.1" />
+        <PackageReference Include="WinUIEx" Version="2.9.3" />
+    </ItemGroup>
+
+    <Target Name="CopyLegalNoticesToBuild" AfterTargets="Build">
+        <Copy SourceFiles="$(MSBuildProjectDirectory)\..\..\LICENSE.md" DestinationFolder="$(OutputPath)" SkipUnchangedFiles="true" />
+        <Copy SourceFiles="$(MSBuildProjectDirectory)\..\..\THIRD-PARTY-NOTICES.md" DestinationFolder="$(OutputPath)" SkipUnchangedFiles="true" />
+    </Target>
+
+    <Target Name="CopyLegalNoticesToPublish" AfterTargets="Publish">
+        <Copy SourceFiles="$(MSBuildProjectDirectory)\..\..\LICENSE.md" DestinationFolder="$(PublishDir)" SkipUnchangedFiles="true" />
+        <Copy SourceFiles="$(MSBuildProjectDirectory)\..\..\THIRD-PARTY-NOTICES.md" DestinationFolder="$(PublishDir)" SkipUnchangedFiles="true" />
+    </Target>
+
+    <Target Name="HideAndCleanupPublishFiles" AfterTargets="Publish" DependsOnTargets="CopyLegalNoticesToPublish">
+        <Exec Condition="'$(Configuration)' == 'Release'" Command="powershell -Command &quot;Get-ChildItem -Path '$(PublishDir)' -Recurse -Exclude 'RapidClicker.exe', 'THIRD-PARTY-NOTICES.md', 'LICENSE.md' | ForEach-Object { $_.Attributes = 'Hidden' }&quot;" />
+    </Target>
+</Project>

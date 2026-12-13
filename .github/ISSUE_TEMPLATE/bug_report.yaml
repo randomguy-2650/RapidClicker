@@ -1,12 +1,12 @@
 name: Bug report 🐛
-description: Create a bug report to help us fix a demonstrable problem in WinClicker.
+description: Create a bug report to help us fix a demonstrable problem in RapidClicker.
 title: "🐛 Bug: "
 labels: ["🐛 bug"]
 body:
     - type: markdown
       attributes:
           value: |
-              Thanks for taking the time to report a bug in WinClicker.
+              Thanks for taking the time to report a bug in RapidClicker.
               A bug is a demonstrable problem caused by some code in this project.
               Wrong category? Go back and choose a different template.
 
@@ -28,7 +28,7 @@ body:
           description: |
               Provide step‐by‐step instructions so we can reliably reproduce the issue.
           placeholder: |
-              1. Open the WinClicker program.
+              1. Open RapidClicker.
               2. Click the **Click coordinates** expander button.
               3. Click on the **Pick coordinates** button inside the expander.
       validations:
@@ -56,17 +56,6 @@ body:
       validations:
           required: true
 
-    - type: input
-      id: sandbox
-      attributes:
-          label: 🧪 Test sandbox
-          description: |
-              Link to a minimal reproduction on the program itself or in a separate repository.
-              Bug reports with sandboxes have higher priority.
-          placeholder: https://github.com/my-username/my-test-sandbox
-      validations:
-          required: false
-
     - type: textarea
       id: screenshots
       attributes:
@@ -77,11 +66,11 @@ body:
           required: false
 
     - type: input
-      id: winclicker-version
+      id: rapidclicker-version
       attributes:
-          label: 🔢 WinClicker version
-          description: Issues will be disregarded on unsupported versions of WinClicker.
-          placeholder: WinClicker v2.1.0
+          label: 🔢 RapidClicker version
+          description: Issues will be disregarded on unsupported versions of RapidClicker.
+          placeholder: RapidClicker v3.0.0
       validations:
           required: true
 
@@ -92,6 +81,10 @@ body:
           options:
               - Windows 11
               - Windows 10
+              - macOS 27 (Golden Gate)
+              - macOS 26 (Tahoe)
+              - macOS 15 (Sequoia)
+              - macOS 14 (Sonoma)
       validations:
           required: true
 
@@ -99,7 +92,7 @@ body:
       id: os-version
       attributes:
           label: 💻🔢 Operating system version
-          placeholder: Version 26H2 (Build 26300.9550)
+          placeholder: Version 26H2 (Build 26300.9550) or macOS 27.2.1
       validations:
           required: true
 

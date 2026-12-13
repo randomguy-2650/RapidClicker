@@ -1,0 +1,356 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<root>
+  <!--
+    Microsoft ResX Schema
+
+    Version 2.0
+
+    The primary goals of this format is to allow a simple XML format
+    that is mostly human readable. The generation and parsing of the
+    various data types are done through the TypeConverter classes
+    associated with the data types.
+
+    Example:
+
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+
+    There are any number of "resheader" rows that contain simple
+    name/value pairs.
+
+    Each data row contains a name, and value. The row also contains a
+    type or mimetype. Type corresponds to a .NET class that support
+    text/value conversion through the TypeConverter architecture.
+    Classes that don't support this are serialized and stored with the
+    mimetype set.
+
+    The mimetype is used for serialized objects, and tells the
+    ResXResourceReader how to depersist the object. This is currently not
+    extensible. For a given mimetype the value must be set accordingly:
+
+    Note - application/x-microsoft.net.object.binary.base64 is the format
+    that the ResXResourceWriter will generate, however the reader can
+    read any of the formats listed below.
+
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ClickCoordinatesExpander.Header" xml:space="preserve">
+    <value>Click coordinates</value>
+    <comment>Header text for the Click coordinates expander.</comment>
+  </data>
+  <data name="ClickCoordinatesExpander_ClickPositionSegmented.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Click position</value>
+    <comment>Header for the segmented control selecting where clicks should occur.</comment>
+  </data>
+  <data name="ClickCoordinatesExpander_ClickPositionSegmented_CustomCoordinatesSegmentedItem.Content" xml:space="preserve">
+    <value>Custom coordinates</value>
+    <comment>Segmented item to set custom click coordinates.</comment>
+  </data>
+  <data name="ClickCoordinatesExpander_TeleportCursorButton.Text" xml:space="preserve">
+    <value>Teleport cursor</value>
+    <comment>Button text to instantly teleport the mouse pointer to the set coordinates.</comment>
+  </data>
+  <data name="ClickCoordinatesExpander_XCoordinateTextBox.Header" xml:space="preserve">
+    <value>X coordinate</value>
+    <comment>Text box header for the horizontal X screen coordinate.</comment>
+  </data>
+  <data name="ClickCoordinatesExpander_YCoordinateTextBox.Header" xml:space="preserve">
+    <value>Y coordinate</value>
+    <comment>Text box header for the vertical Y screen coordinate.</comment>
+  </data>
+  <data name="ClickIntervalExpander.Header" xml:space="preserve">
+    <value>Click interval</value>
+    <comment>Header text for the Click interval expander.</comment>
+  </data>
+  <data name="ClickIntervalExpander_HoursTextBox.Header" xml:space="preserve">
+    <value>Hours</value>
+    <comment>Text box header for Hours component of the click interval.</comment>
+  </data>
+  <data name="ClickIntervalExpander_MillisecondsTextBox.Header" xml:space="preserve">
+    <value>Milliseconds</value>
+    <comment>Text box header for Milliseconds component of the click interval.</comment>
+  </data>
+  <data name="ClickIntervalExpander_MinutesTextBox.Header" xml:space="preserve">
+    <value>Minutes</value>
+    <comment>Text box header for Minutes component of the click interval.</comment>
+  </data>
+  <data name="ClickIntervalExpander_SecondsTextBox.Header" xml:space="preserve">
+    <value>Seconds</value>
+    <comment>Text box header for Seconds component of the click interval.</comment>
+  </data>
+  <data name="ClickOptionsExpander.Header" xml:space="preserve">
+    <value>Click options</value>
+    <comment>Header text for the Click options expander.</comment>
+  </data>
+  <data name="ClickOptionsExpander_ClickTypeComboBox.Header" xml:space="preserve">
+    <value>Click type</value>
+    <comment>Combobox header for selecting single or double click action.</comment>
+  </data>
+  <data name="ClickOptionsExpander_ClickTypeComboBox_DoubleComboBoxItem.Content" xml:space="preserve">
+    <value>Double</value>
+    <comment>Combobox option for a double‐click action.</comment>
+  </data>
+  <data name="ClickOptionsExpander_ClickTypeComboBox_SingleComboBoxItem.Content" xml:space="preserve">
+    <value>Single</value>
+    <comment>Combobox option for a single‐click action.</comment>
+  </data>
+  <data name="ClickOptionsExpander_MouseButtonComboBox.Header" xml:space="preserve">
+    <value>Mouse button</value>
+    <comment>Combobox header for selecting which mouse button to use.</comment>
+  </data>
+  <data name="ClickOptionsExpander_MouseButtonComboBox_LeftComboBoxItem.Content" xml:space="preserve">
+    <value>Left</value>
+    <comment>Combobox option for left mouse button.</comment>
+  </data>
+  <data name="ClickOptionsExpander_MouseButtonComboBox_MiddleComboBoxItem.Content" xml:space="preserve">
+    <value>Middle</value>
+    <comment>Combobox option for middle mouse button.</comment>
+  </data>
+  <data name="ClickOptionsExpander_MouseButtonComboBox_RightComboBoxItem.Content" xml:space="preserve">
+    <value>Right</value>
+    <comment>Combobox option for right mouse button.</comment>
+  </data>
+  <data name="ShortcutSettingsCard.Header" xml:space="preserve">
+    <value>Shortcut settings</value>
+    <comment>Header text for the global shortcut settings expander card.</comment>
+  </data>
+  <data name="Footer_StartButton.Text" xml:space="preserve">
+    <value>Start</value>
+    <comment>Main action button text to start the autoclicker.</comment>
+  </data>
+  <data name="Footer_StopButton.Text" xml:space="preserve">
+    <value>Stop</value>
+    <comment>Main action button text to stop the autoclicker.</comment>
+  </data>
+  <data name="AppNavigationView_ClickerNavigationViewItem.Content" xml:space="preserve">
+    <value>Clicker</value>
+    <comment>Navigation item label for the main Clicker page.</comment>
+  </data>
+  <data name="SettingsPage_Title.Text" xml:space="preserve">
+    <value>Settings</value>
+    <comment>Page title for the settings view.</comment>
+  </data>
+  <data name="SettingsPage_AppearanceSectionHeader.Text" xml:space="preserve">
+    <value>Appearance</value>
+    <comment>Settings section header grouping visual customisation settings.</comment>
+  </data>
+  <data name="SettingsPage_AppThemeSettingsExpander.Header" xml:space="preserve">
+    <value>App theme</value>
+    <comment>Header text for the app theme settings card.</comment>
+  </data>
+  <data name="SettingsPage_AppThemeSettingsExpander.Description" xml:space="preserve">
+    <value>Select which app theme to display</value>
+    <comment>Subtitle description explaining the app theme settings card.</comment>
+  </data>
+  <data name="SettingsPage_AppThemeSettingsExpander_LightRadioButton.Content" xml:space="preserve">
+    <value>Light</value>
+    <comment>Radio button option to force light mode theme in the app theme settings card.</comment>
+  </data>
+  <data name="SettingsPage_AppThemeSettingsExpander_DarkRadioButton.Content" xml:space="preserve">
+    <value>Dark</value>
+    <comment>Radio button option to force dark mode theme in the app theme settings card.</comment>
+  </data>
+  <data name="SettingsPage_AppThemeSettingsExpander_UseSystemSettingRadioButton.Content" xml:space="preserve">
+    <value>Use system setting</value>
+    <comment>Radio button option tomatch the operating system theme in the app theme settings card.</comment>
+  </data>
+  <data name="SettingsPage_AboutSectionHeader.Text" xml:space="preserve">
+    <value>About</value>
+    <comment>Settings section header grouping application details and licences.</comment>
+  </data>
+  <data name="SettingsPage_WinClickerSettingsExpander.Description" xml:space="preserve">
+    <value>© 2026–present randomguy-2650 and his contributors</value>
+    <comment>Copyright notice and version info footer string</comment>
+  </data>
+  <data name="SettingsPage_WinClickerSettingsExpander_LegalSettingsCard_MITLicenseHyperlinkButton.Content" xml:space="preserve">
+    <value>MIT License</value>
+    <comment>Link text pointing to the software licensing details.</comment>
+  </data>
+  <data name="SettingsPage_WinClickerSettingsExpander_LegalSettingsCard_ThirdPartyNoticesHyperlinkButton.Content" xml:space="preserve">
+    <value>Third‐party notices</value>
+    <comment>Link text pointing to third‐party dependency disclosures.</comment>
+  </data>
+  <data name="ShortcutSettingsCard_ActionButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>Customize shortcut</value>
+    <comment>Hover tooltip text for the shortcut edit action button.</comment>
+  </data>
+  <data name="ShortcutSettingsCard_ActionButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Customize shortcut</value>
+    <comment>Screen reader name for the shortcut edit action button.</comment>
+  </data>
+  <data name="ShortcutCaptureDialog_Description.Text" xml:space="preserve">
+    <value>A shortcut should start with the **Windows key**, **Ctrl**, **Alt** or **Shift**.</value>
+    <comment>Instructional guideline text explaining valid modifier keys. Do not remove **bold** syntax, this will be displayed properly.</comment>
+  </data>
+  <data name="ShortcutCaptureDialog.Title" xml:space="preserve">
+    <value>Shortcut settings</value>
+    <comment>Title text displayed on the shortcut recording dialog window.</comment>
+  </data>
+  <data name="ShortcutCaptureDialog.CloseButtonText" xml:space="preserve">
+    <value>Cancel</value>
+    <comment>Dialog cancellation button text.</comment>
+  </data>
+  <data name="ShortcutCaptureDialog.PrimaryButtonText" xml:space="preserve">
+    <value>Save</value>
+    <comment>Dialog confirmation button text to save configuration.</comment>
+  </data>
+  <data name="ShortcutCaptureDialog_ResetButtonText.Text" xml:space="preserve">
+    <value>Reset</value>
+    <comment>Button text to reset shortcut settings to default values.</comment>
+  </data>
+  <data name="ShortcutCaptureDialog_ClearButtonText.Text" xml:space="preserve">
+    <value>Clear</value>
+    <comment>Button text to clear the currently assigned shortcut key.</comment>
+  </data>
+  <data name="ClickIntervalExpander_RandomOffsetLabel.Text" xml:space="preserve">
+    <value>Random offset (in ms)</value>
+    <comment>Visual label indicating the random offset option.</comment>
+  </data>
+  <data name="ClickIntervalExpander_RandomOffsetLabel.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Random offset in milliseconds</value>
+    <comment>Screen reader automation name overriding the abbreviated text, keep fully expanded without “ms” unit abbreviation.</comment>
+  </data>
+  <data name="ClickIntervalExpander_RandomOffsetToggleSwitch.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Enable random offset</value>
+    <comment>Screen reader automation name for the random offset toggle switch.</comment>
+  </data>
+  <data name="ClickOptionsExpander_ClickRepeatRadioButtons_CustomCountRadioButton.Content" xml:space="preserve">
+    <value>Custom count</value>
+    <comment>Radio button content to choose how many times the autoclicker should click.</comment>
+  </data>
+  <data name="ClickOptionsExpander_ClickRepeatRadioButtons_ContinuouslyRadioButton.Content" xml:space="preserve">
+    <value>Continuously</value>
+    <comment>Radio button content so the autoclicker clicks until you stop it manually.</comment>
+  </data>
+  <data name="ClickOptionsExpander_ClickRepeatRadioButtons.Header" xml:space="preserve">
+    <value>Click repeat</value>
+    <comment>Header for the Click repeat radio buttons.</comment>
+  </data>
+  <data name="ClickOptionsExpander_CustomRepeatCountNumberBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Custom repeat count</value>
+    <comment>Screen reader name for the Custom repeat count number box.</comment>
+  </data>
+  <data name="SettingsPage_WinClickerSettingsExpander_GitHubRepositorySettingsCard.Header" xml:space="preserve">
+    <value>GitHub repository</value>
+    <comment>Settings card link to the GitHub repository.</comment>
+  </data>
+  <data name="SettingsPage_WinClickerSettingsExpander_ReportIssueSettingsCard.Header" xml:space="preserve">
+    <value>Report an issue on GitHub</value>
+    <comment>Settings card link to report an issue on GitHub.</comment>
+  </data>
+  <data name="SettingsPage_WinClickerSettingsExpander_DependenciesAndReferencesSettingsCard.Header" xml:space="preserve">
+    <value>Dependencies &amp; references</value>
+    <comment>Settings card listing links to top‐level dependencies and references.</comment>
+  </data>
+  <data name="SettingsPage_WinClickerSettingsExpander_LegalSettingsCard.Header" xml:space="preserve">
+    <value>Legal</value>
+    <comment>Settings card listing links to legal notices.</comment>
+  </data>
+  <data name="ClickCoordinatesExpander_PickCoordinatesButton.Text" xml:space="preserve">
+    <value>Pick coordinates</value>
+    <comment>Button text to interactively pick screen coordinates.</comment>
+  </data>
+  <data name="ClickCoordinatesExpander_ClickPositionSegmented_CursorPositionSegmentedItem.Content" xml:space="preserve">
+    <value>Cursor position</value>
+    <comment>Segmented item to target the current cursor position.</comment>
+  </data>
+  <data name="AppTitleBar_StandardViewButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Back to standard view</value>
+    <comment>Screen reader automation name for the Standard view button in the title bar.</comment>
+  </data>
+  <data name="Footer_CompactViewButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Switch to compact view</value>
+    <comment>Screen reader automation name for the compact view action button.</comment>
+  </data>
+  <data name="Footer_CompactViewButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>Switch to compact view</value>
+    <comment>Hover tooltip text for the compact view action button.</comment>
+  </data>
+  <data name="AppTitleBar_StandardViewButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
+    <value>Back to standard view</value>
+    <comment>Hover tooltip text for the Standard view button in the title bar.</comment>
+  </data>
+</root>
