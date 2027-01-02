@@ -9,9 +9,9 @@
     xmlns:interactivity="using:Microsoft.Xaml.Interactivity"
     xmlns:local="using:RapidClicker.Pages"
     xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
-    xmlns:toolkit="using:CommunityToolkit.WinUI.Controls"
     xmlns:viewModels="using:RapidClicker.ViewModels"
     d:DataContext="{d:DesignInstance Type=viewModels:MainViewModel}"
+    NavigationCacheMode="Required"
     mc:Ignorable="d">
     <Grid>
         <Grid.RowDefinitions>
@@ -138,13 +138,14 @@
                     HorizontalAlignment="Stretch"
                     HorizontalContentAlignment="Stretch">
                     <StackPanel Orientation="Vertical" Spacing="16">
-                        <toolkit:Segmented
+                        <RadioButtons
                             x:Uid="ClickCoordinatesExpander_ClickPositionSegmented"
                             HorizontalAlignment="Stretch"
-                            SelectedIndex="{x:Bind ViewModel.CoordModeIndex, Mode=TwoWay}">
-                            <toolkit:SegmentedItem x:Uid="ClickCoordinatesExpander_ClickPositionSegmented_CursorPositionSegmentedItem" />
-                            <toolkit:SegmentedItem x:Uid="ClickCoordinatesExpander_ClickPositionSegmented_CustomCoordinatesSegmentedItem" />
-                        </toolkit:Segmented>
+                            SelectedIndex="{x:Bind ViewModel.CoordModeIndex, Mode=TwoWay}"
+                            Style="{StaticResource SegmentedRadioButtonsStyle}">
+                            <RadioButton x:Uid="ClickCoordinatesExpander_ClickPositionSegmented_CursorPositionSegmentedItem" Style="{StaticResource SegmentedRadioButtonStyle}" />
+                            <RadioButton x:Uid="ClickCoordinatesExpander_ClickPositionSegmented_CustomCoordinatesSegmentedItem" Style="{StaticResource SegmentedRadioButtonStyle}" />
+                        </RadioButtons>
 
                         <StackPanel Orientation="Vertical" Spacing="12">
                             <Grid HorizontalAlignment="Stretch" ColumnSpacing="8">
@@ -191,7 +192,7 @@
                                             HorizontalAlignment="Center"
                                             VerticalAlignment="Center"
                                             FontSize="16"
-                                            Glyph="&#xF272;" />
+                                            Glyph="&#xE8B0;" />
                                         <TextBlock x:Name="TeleportCursorButtonText" x:Uid="ClickCoordinatesExpander_TeleportCursorButton" />
                                     </StackPanel>
                                 </Button>
@@ -207,7 +208,7 @@
                                             HorizontalAlignment="Center"
                                             VerticalAlignment="Center"
                                             FontSize="16"
-                                            Glyph="&#xE8B0;" />
+                                            Glyph="&#xF272;" />
                                         <TextBlock x:Name="PickCoordinatesButtonText" x:Uid="ClickCoordinatesExpander_PickCoordinatesButton" />
                                     </StackPanel>
                                 </Button>

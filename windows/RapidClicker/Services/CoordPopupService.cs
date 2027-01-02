@@ -60,7 +60,7 @@ namespace RapidClicker.Services
 
             _appWindow.SetPresenter(presenter);
 
-            _overlayWindow.Width = 124;
+            _overlayWindow.Width = 136;
             _overlayWindow.Height = 64;
 
             _appWindow.Show();
@@ -124,7 +124,7 @@ namespace RapidClicker.Services
             int offsetRight = (int)(physicalOffsetRight * scale);
             int offsetDown = (int)(physicalOffsetDown * scale);
 
-            int popupWidth = (int)(124 * scale);
+            int popupWidth = (int)(136 * scale);
             int popupHeight = (int)(64 * scale);
 
             var (screenWidth, screenHeight) = GetPrimaryScreenSize();

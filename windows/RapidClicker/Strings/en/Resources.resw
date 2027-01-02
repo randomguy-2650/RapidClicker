@@ -235,7 +235,7 @@
   </data>
   <data name="SettingsPage_AppThemeSettingsExpander_UseSystemSettingRadioButton.Content" xml:space="preserve">
     <value>Use system setting</value>
-    <comment>Radio button option tomatch the operating system theme in the app theme settings card.</comment>
+    <comment>Radio button option to match the operating system theme in the app theme settings card.</comment>
   </data>
   <data name="SettingsPage_AboutSectionHeader.Text" xml:space="preserve">
     <value>About</value>

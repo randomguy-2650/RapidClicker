@@ -77,8 +77,8 @@ git clone https://github.com/randomguy-2650/RapidClicker.git
 
 **Voraussetzungen:**
 
-- Auf deinem Mac muss macOS 26 Tahoe oder neuer installiert sein.
-- Auf deinem Mac muss Xcode 26.0 oder neuer installiert sein.
+- Auf deinem Mac muss macOS 26.6 oder neuer installiert sein.
+- Auf deinem Mac muss Xcode 27.0 oder neuer installiert sein.
 
 Installiere Xcode aus dem [Mac App Store](https://apps.apple.com/de/app/xcode/id497799835) (oder lade es von der [Apple Developer‐Website](https://developer.apple.com/xcode) herunter).
 
@@ -91,7 +91,11 @@ git clone https://github.com/randomguy-2650/RapidClicker.git
 Öffne `macos/RapidClicker.xcodeproj` in Xcode, warte, bis der Swift Package Manager die Abhängigkeiten aufgelöst hat und drücke <kbd aria-label="Befehlstaste">⌘</kbd> <kbd>R</kbd> (oder wähle **Produkt > Ausführen**), um RapidClicker zu bauen und auszuführen.
 
 > [!NOTE]
-> Um globale Klicksimulation und globale Tastaturkurzbefehle in Debug‐Builds zu testen, erteile RapidClicker bei entsprechender Aufforderung unter **Systemeinstellungen > Datenschutz & Sicherheit > Gerätesteuerung und Datenzugriff** (oder **Bedienungshilfen** unter macOS 26 und älter) die Berechtigung zur Steuerung deines Macs.
+> Um globale Klicksimulation und globale Tastaturkurzbefehle in Debug‐Builds zu testen, erteile RapidClicker unter **Systemeinstellungen > Datenschutz & Sicherheit** die Berechtigung, deinen Mac zu steuern:
+>
+> - **macOS 27.3 und neuer:** Öffne **Umgehen von Schutzfunktionen für System und Apps**, klicke unten auf **+**, wähle **RapidClicker** unter **Kürzlich aufgefordert**, klicke auf **Schutzfunktionen des Systems umgehen**, bestätige alle Punkte mit **OK** und klicke auf **Umgehen der Schutzfunktionen für System und Apps erlauben** (RapidClicker führt dich bei der ersten Verwendung ebenfalls durch diese Schritte).
+> - **macOS 27.0–27.2.1:** Öffne bei der entsprechenden Aufforderung bei der ersten Verwendung **Gerätesteuerung und Datenzugriff** und aktiviere **RapidClicker**.
+> - **macOS 26 und älter:** Öffne bei der entsprechenden Aufforderung bei der ersten Verwendung **Bedienungshilfen** und aktiviere **RapidClicker**.
 
 ## 📖 Dokumentation
 

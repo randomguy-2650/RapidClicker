@@ -7,7 +7,7 @@
     </ul>
 </details>
 
-We take security of RapidClicker seriously. This explains how to report issues and what you can expect from us.
+We take the security of RapidClicker seriously. This explains how to report issues and what you can expect from us.
 
 ## 🐞 Reporting a vulnerability
 
@@ -27,9 +27,9 @@ When reporting, please provide as much detail as possible:
 
 ## 🤝 Our commitment
 
-- We will acknowledge your report within 48 hours (2 days)
-- We will provide a timeline for investigation or mitigation
-- We will keep you informed of progress until resolution
+- We will acknowledge your report within 48 hours (2 days).
+- We will provide a timeline for investigation or mitigation.
+- We will keep you informed of progress until resolution.
 
 ## ✅ Responsible disclosure
 

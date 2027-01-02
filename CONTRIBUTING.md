@@ -77,8 +77,8 @@ Open `windows/RapidClicker.slnx` in Visual Studio to build and run RapidClicker.
 
 **Prerequisites:**
 
-- Your Mac must be running macOS 26 Tahoe or later.
-- Your Mac must have Xcode 26.0 or later installed.
+- Your Mac must be running macOS 26.6 or later.
+- Your Mac must have Xcode 27.0 or later installed.
 
 Install Xcode from the [Mac App Store](https://apps.apple.com/app/xcode/id497799835) (or download it from the [Apple Developer website](https://developer.apple.com/xcode)).
 
@@ -91,7 +91,11 @@ git clone https://github.com/randomguy-2650/RapidClicker.git
 Open `macos/RapidClicker.xcodeproj` in Xcode, wait for Swift Package Manager to resolve dependencies and press <kbd aria-label="Command">⌘</kbd> <kbd>R</kbd> (or select **Product > Run**) to build and run RapidClicker.
 
 > [!NOTE]
-> To test global click simulation and global keyboard shortcuts in Debug builds, grant RapidClicker permission to control your Mac under **System Settings > Privacy & Security > Device Control and Data Access** (or **Accessibility** in macOS 26 and earlier) when prompted.
+> To test global click simulation and global keyboard shortcuts in Debug builds, grant RapidClicker permission to control your Mac in **System Settings > Privacy & Security**:
+>
+> - **macOS 27.3 and later:** Open **System & App Protection Override**, click **+** at the bottom, pick **RapidClicker** under **Recently Requested**, click **Override System Protections**, then click **OK** on each item and **Allow System & App Protection Override** (RapidClicker will also guide you through these steps on first use).
+> - **macOS 27.0–27.2.1:** When prompted on first use, open **Device Control and Data Access** and enable **RapidClicker**.
+> - **macOS 26 and earlier:** When prompted on first use, open **Accessibility** and enable **RapidClicker**.
 
 ## 📖 Documentation
 

@@ -31,6 +31,8 @@ Du kannst RapidClicker mit [WinGet](https://learn.microsoft.com/de-de/windows/pa
 winget install randomguy-2650.RapidClicker
 ```
 
+Nach der Installation kannst du RapidClicker jederzeit starten, indem du `rapidclicker` im Terminal oder im Dialog **Ausführen** (<kbd>Windows</kbd> <kbd>R</kbd>) ausführst.
+
 #### Manuell installieren
 
 Gehe zur [RapidClicker Releases‐Seite](https://github.com/randomguy-2650/RapidClicker/releases), scrolle nach unten zum Abschnitt **Assets** und lade die `.zip`‐Datei herunter, die zu deiner Systemarchitektur passt (x64 oder ARM64).
@@ -51,7 +53,11 @@ Du kannst RapidClicker mit [Homebrew](https://brew.sh/de) im Terminal installier
 brew install --cask randomguy-2650/tap/rapidclicker
 ```
 
-Erteile RapidClicker bei der ersten Verwendung auf Aufforderung die Berechtigung zur Steuerung deines Macs, damit die App Mausklicks simulieren kann. Du kannst dies unter **Systemeinstellungen > Datenschutz & Sicherheit > Gerätesteuerung und Datenzugriff** (oder **Bedienungshilfen** unter macOS 26 oder älter) aktivieren.
+Um Mausklicks zu simulieren, erteile RapidClicker unter **Systemeinstellungen > Datenschutz & Sicherheit** die Berechtigung, deinen Mac zu steuern:
+
+- **macOS 27.3 und neuer:** Öffne **Umgehen von Schutzfunktionen für System und Apps**, klicke unten auf **+**, wähle **RapidClicker** unter **Kürzlich aufgefordert**, klicke auf **Schutzfunktionen des Systems umgehen**, bestätige alle Punkte mit **OK** und klicke auf **Umgehen der Schutzfunktionen für System und Apps erlauben** (RapidClicker führt dich bei der ersten Verwendung ebenfalls durch diese Schritte).
+- **macOS 27.0–27.2.1:** Öffne bei der entsprechenden Aufforderung bei der ersten Verwendung **Gerätesteuerung und Datenzugriff** und aktiviere **RapidClicker**.
+- **macOS 26 und älter:** Öffne bei der entsprechenden Aufforderung bei der ersten Verwendung **Bedienungshilfen** und aktiviere **RapidClicker**.
 
 #### Manuell installieren
 
@@ -64,13 +70,17 @@ Da RapidClicker nicht mit einer Apple‐Entwickler‐ID notarisiert ist, blockie
 1. Versuche, **RapidClicker** aus deinem Ordner **Programme** zu öffnen und schließe das Warnfenster.
 2. Öffne **Systemeinstellungen > Datenschutz & Sicherheit**, scrolle nach unten zum Abschnitt **Sicherheit** und klicke neben RapidClicker auf **Dennoch öffnen**.
 
-Alternativ kannst du das Quarantäne‐Attribut direkt im Terminal entfernen:
+    Alternativ kannst du das Quarantäne‐Attribut direkt im Terminal entfernen:
 
-```bash
-xattr -cr /Applications/RapidClicker.app
-```
+    ```bash
+    xattr -cr /Applications/RapidClicker.app
+    ```
 
-Erteile RapidClicker bei der ersten Verwendung auf Aufforderung die Berechtigung zur Steuerung deines Macs, damit die App Mausklicks simulieren kann. Du kannst dies unter **Systemeinstellungen > Datenschutz & Sicherheit > Gerätesteuerung und Datenzugriff** (oder **Bedienungshilfen** unter macOS 26 oder älter) aktivieren.
+Um Mausklicks zu simulieren, erteile RapidClicker unter **Systemeinstellungen > Datenschutz & Sicherheit** die Berechtigung, deinen Mac zu steuern:
+
+- **macOS 27.3 und neuer:** Öffne **Umgehen von Schutzfunktionen für System und Apps**, klicke unten auf **+**, wähle **RapidClicker** unter **Kürzlich aufgefordert**, klicke auf **Schutzfunktionen des Systems umgehen**, bestätige alle Punkte mit **OK** und klicke auf **Umgehen der Schutzfunktionen für System und Apps erlauben** (RapidClicker führt dich bei der ersten Verwendung ebenfalls durch diese Schritte).
+- **macOS 27.0–27.2.1:** Öffne bei der entsprechenden Aufforderung bei der ersten Verwendung **Gerätesteuerung und Datenzugriff** und aktiviere **RapidClicker**.
+- **macOS 26 und älter:** Öffne bei der entsprechenden Aufforderung bei der ersten Verwendung **Bedienungshilfen** und aktiviere **RapidClicker**.
 
 ## 💻 Unterstützte Betriebssysteme
 

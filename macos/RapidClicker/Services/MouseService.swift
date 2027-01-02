@@ -1,3 +1,4 @@
+import AppKit
 import ApplicationServices
 import CoreGraphics
 import Foundation
@@ -19,7 +20,20 @@ final class MouseService: MouseServiceProtocol {
                     prompt
             ] as CFDictionary
 
-        return AXIsProcessTrustedWithOptions(options)
+        let isTrusted = AXIsProcessTrustedWithOptions(options)
+
+        if !isTrusted && prompt {
+            let version = ProcessInfo.processInfo.operatingSystemVersion
+            let isMacOS27_3OrLater =
+                (version.majorVersion > 27)
+                || (version.majorVersion == 27 && version.minorVersion >= 3)
+
+            if isMacOS27_3OrLater {
+                showPermissionAlert()
+            }
+        }
+
+        return isTrusted
     }
 
     func moveMouse(_ x: Int, _ y: Int) {
@@ -63,6 +77,53 @@ final class MouseService: MouseServiceProtocol {
             if type == "Double" && i == 0 {
                 Thread.sleep(forTimeInterval: 0.05)
             }
+        }
+    }
+
+    private func showPermissionAlert() {
+        let alert = NSAlert()
+
+        alert.alertStyle = .informational
+        alert.messageText = String(
+            localized: "Allow RapidClicker to control your Mac"
+        )
+        alert.informativeText = String(
+            localized:
+                "RapidClicker needs permission to simulate clicks.\n\nIn System Settings > Privacy & Security > System & App Protection Override, click + at the bottom, pick RapidClicker under Recently Requested, click Override System Protections, then click OK on each item and Allow System & App Protection Override."
+        )
+
+        let openButton = alert.addButton(
+            withTitle: String(localized: "Open System Settings")
+        )
+
+        openButton.target = self
+        openButton.action = #selector(openSystemSettingsClicked)
+
+        alert.addButton(withTitle: String(localized: "Cancel"))
+
+        let pollTimer = Timer(timeInterval: 0.5, repeats: true) { _ in
+            if AXIsProcessTrusted() {
+                NSApp.abortModal()
+            }
+        }
+
+        RunLoop.main.add(pollTimer, forMode: .modalPanel)
+
+        defer {
+            pollTimer.invalidate()
+        }
+
+        NSApp.activate()
+
+        _ = alert.runModal()
+    }
+
+    @objc private func openSystemSettingsClicked() {
+        if let url = URL(
+            string:
+                "x-apple.systempreferences:com.apple.preference.security?Privacy_Accessibility"
+        ) {
+            NSWorkspace.shared.open(url)
         }
     }
 

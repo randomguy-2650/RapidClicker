@@ -25,6 +25,12 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
 
         DispatchQueue.main.async {
             Self.updateClickerMenu()
+
+            for window in NSApp.windows
+            where window.identifier?.rawValue == "main" {
+                window.collectionBehavior.remove([.transient, .ignoresCycle])
+                window.collectionBehavior.insert(.managed)
+            }
         }
     }
 
@@ -135,7 +141,7 @@ struct ClickerCommands: Commands {
 
             Divider()
 
-            Button("Pick Coordinates") {
+            Button("Pick Coordinates…") {
                 vm?.startPicking()
             }
             .disabled(

@@ -23,6 +23,17 @@
         }
       }
     },
+    "Allow RapidClicker to control your Mac" : {
+      "comment" : "Title of the permission alert shown on macOS 27.3 and later when RapidClicker lacks permission to control the Mac",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "RapidClicker erlauben, deinen Mac zu steuern"
+          }
+        }
+      }
+    },
     "Appearance" : {
       "comment" : "Settings section header grouping visual customisation settings",
       "localizations" : {
@@ -30,6 +41,17 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Erscheinungsbild"
+          }
+        }
+      }
+    },
+    "Cancel" : {
+      "comment" : "Text for the Cancel button",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abbrechen"
           }
         }
       }
@@ -74,12 +96,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Klickposition"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Click position"
           }
         }
       }
@@ -348,24 +364,35 @@
         }
       }
     },
-    "Pick coordinates" : {
+    "Open System Settings" : {
+      "comment" : "Text for the button to open System Settings. Translate System Settings as how Apple does it in the target language.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Systemeinstellungen öffnen"
+          }
+        }
+      }
+    },
+    "Pick coordinates…" : {
       "comment" : "Button label to interactively pick screen coordinates. In English, this must be kept in Sentence case.",
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Koordinaten auswählen"
+            "value" : "Koordinaten auswählen …"
           }
         }
       }
     },
-    "Pick Coordinates" : {
+    "Pick Coordinates…" : {
       "comment" : "Label for the Pick coordinates menu bar item visible under Clicker. In English, this must be kept in Title Case to be consistent with all other menu bar items.",
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Koordinaten auswählen"
+            "value" : "Koordinaten auswählen …"
           }
         }
       }
@@ -377,6 +404,17 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Zufälliger Versatz"
+          }
+        }
+      }
+    },
+    "RapidClicker needs permission to simulate clicks.\n\nIn System Settings > Privacy & Security > System & App Protection Override, click + at the bottom, pick RapidClicker under Recently Requested, click Override System Protections, then click OK on each item and Allow System & App Protection Override." : {
+      "comment" : "Informative text in the permission alert shown on macOS 27.3 and later when RapidClicker lacks permission to control the Mac. Translate macOS UI terms (System Settings, Privacy & Security, System & App Protection Override, Recently Requested, Override System Protections, OK and Allow System & App Protection) as Apple translates them in the target language, and keep the translation concise so the alert remains compact (except in German… because of this).",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "RapidClicker benötigt die Berechtigung, Klicks zu simulieren.\n\nWähle in Systemeinstellungen > Datenschutz & Sicherheit > Umgehen von Schutzfunktionen für System und Apps unten +, wähle RapidClicker unter Kürzlich aufgefordert, klicke auf Schutzfunktionen des Systems umgehen, bestätige alle Punkte mit OK und klicke auf Umgehen der Schutzfunktionen für System und Apps erlauben."
           }
         }
       }
@@ -503,7 +541,7 @@
       }
     },
     "Stop" : {
-      "comment" : "Main action button text to stop the autoclicker.",
+      "comment" : "Main action button text to stop the autoclicker",
       "localizations" : {
         "de" : {
           "stringUnit" : {

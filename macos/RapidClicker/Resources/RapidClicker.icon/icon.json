@@ -1,19 +1,81 @@
 {
   "features" : [
-    "refractivity"
+    "refractivity",
+    "specular-location"
   ],
   "fill" : "automatic",
   "groups" : [
     {
-      "blur-material" : null,
-      "layers" : [
+      "blur-material-specializations" : [
         {
-          "hidden" : false,
-          "image-name" : "cursor.png",
-          "name" : "Cursor"
+          "value" : 0.5
+        },
+        {
+          "appearance" : "dark",
+          "value" : null
         }
       ],
-      "lighting" : "individual",
+      "hidden" : false,
+      "layers" : [
+        {
+          "fill-specializations" : [
+            {
+              "appearance" : "dark",
+              "value" : {
+                "solid" : "srgb:0.10588,0.10588,0.11373,1.00000"
+              }
+            },
+            {
+              "appearance" : "tinted",
+              "value" : {
+                "solid" : "srgb:0.28235,0.28235,0.30196,1.00000"
+              }
+            }
+          ],
+          "glass-specializations" : [
+            {
+              "appearance" : "dark",
+              "value" : true
+            },
+            {
+              "appearance" : "tinted",
+              "value" : true
+            }
+          ],
+          "hidden" : false,
+          "image-name" : "cursor-stroke.png",
+          "name" : "Cursor stroke"
+        },
+        {
+          "fill-specializations" : [
+            {
+              "appearance" : "dark",
+              "value" : "none"
+            }
+          ],
+          "glass-specializations" : [
+            {
+              "value" : false
+            },
+            {
+              "appearance" : "dark",
+              "value" : false
+            }
+          ],
+          "hidden" : false,
+          "image-name" : "cursor-fill.png",
+          "name" : "Cursor fill"
+        }
+      ],
+      "lighting-specializations" : [
+        {
+          "value" : "individual"
+        },
+        {
+          "appearance" : "dark",
+          "value" : "individual"
+        }
+      ],
       "name" : "Cursor container",
       "position" : {
         "scale" : 1,
@@ -29,13 +91,36 @@
       },
       "shadow" : {
         "kind" : "neutral",
-        "opacity" : 0.4
+        "opacity" : 0.6
       },
-      "specular" : true,
-      "translucency" : {
-        "enabled" : true,
-        "value" : 0.3
-      }
+      "specular-specializations" : [
+        {
+          "value" : "outside"
+        },
+        {
+          "appearance" : "dark",
+          "value" : "outside"
+        },
+        {
+          "appearance" : "tinted",
+          "value" : "outside"
+        }
+      ],
+      "translucency-specializations" : [
+        {
+          "value" : {
+            "enabled" : true,
+            "value" : 0.3
+          }
+        },
+        {
+          "appearance" : "dark",
+          "value" : {
+            "enabled" : true,
+            "value" : 0.3
+          }
+        }
+      ]
     },
     {
       "blend-mode" : "normal",
@@ -47,6 +132,7 @@
           "name" : "Inner click pulse"
         },
         {
+          "glass" : true,
           "image-name" : "middle-click-pulse.png",
           "name" : "Middle click pulse"
         },

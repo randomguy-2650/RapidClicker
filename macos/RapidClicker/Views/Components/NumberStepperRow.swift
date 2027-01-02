@@ -113,6 +113,7 @@ struct NumberStepperRow: View {
                 .focusable(false)
                 .accessibilityHidden(true)
             }
+            .frame(height: 19) // Dirty height alignment fix
         }
     }
 

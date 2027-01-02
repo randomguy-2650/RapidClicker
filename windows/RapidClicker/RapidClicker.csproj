@@ -8,9 +8,9 @@
         <LangVersion>preview</LangVersion>
         <Nullable>enable</Nullable>
         <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
-        <Version>3.0.0</Version>
-        <FileVersion>3.0.0.0</FileVersion>
-        <AssemblyVersion>3.0.0.0</AssemblyVersion>
+        <Version>3.0.1</Version>
+        <FileVersion>3.0.1.0</FileVersion>
+        <AssemblyVersion>3.0.1.0</AssemblyVersion>
         <Company>RapidClicker</Company>
         <Product>RapidClicker</Product>
         <Description>RapidClicker is a high‐performance, lightweight autoclicker designed for Windows and macOS.</Description>
@@ -29,6 +29,7 @@
         <PublishSingleFile>true</PublishSingleFile>
         <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
         <EnableMsixTooling>true</EnableMsixTooling>
+        <DefineConstants>$(DefineConstants);DISABLE_XAML_GENERATED_MAIN</DefineConstants>
     </PropertyGroup>
 
     <PropertyGroup>
@@ -47,12 +48,11 @@
     <ItemGroup>
         <PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.2" />
         <PackageReference Include="CommunityToolkit.WinUI.Behaviors" Version="8.2.251219" />
-        <PackageReference Include="CommunityToolkit.WinUI.Controls.Segmented" Version="8.2.251219" />
         <PackageReference Include="CommunityToolkit.WinUI.Controls.SettingsControls" Version="8.2.251219" />
         <PackageReference Include="Microsoft.Windows.SDK.BuildTools" Version="10.0.28000.3231" />
-        <PackageReference Include="Microsoft.WindowsAppSDK" Version="2.7.0" />
+        <PackageReference Include="Microsoft.WindowsAppSDK" Version="2.7.2" />
         <PackageReference Include="Microsoft.Xaml.Behaviors.WinUI.Managed" Version="3.0.1" />
-        <PackageReference Include="WinUIEx" Version="2.9.3" />
+        <PackageReference Include="WinUIEx" Version="2.10.0" />
     </ItemGroup>
 
     <Target Name="CopyLegalNoticesToBuild" AfterTargets="Build">
@@ -66,6 +66,7 @@
     </Target>
 
     <Target Name="HideAndCleanupPublishFiles" AfterTargets="Publish" DependsOnTargets="CopyLegalNoticesToPublish">
+        <Delete Condition="'$(Configuration)' == 'Release'" Files="$(PublishDir)RestartAgent.exe" />
         <Exec Condition="'$(Configuration)' == 'Release'" Command="powershell -Command &quot;Get-ChildItem -Path '$(PublishDir)' -Recurse -Exclude 'RapidClicker.exe', 'THIRD-PARTY-NOTICES.md', 'LICENSE.md' | ForEach-Object { $_.Attributes = 'Hidden' }&quot;" />
     </Target>
 </Project>

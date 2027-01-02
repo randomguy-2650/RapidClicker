@@ -31,7 +31,7 @@ struct ClickCoordinatesSection: View {
                 }
 
                 Button(action: vm.startPicking) {
-                    Label("Pick coordinates", systemImage: "scope")
+                    Label("Pick coordinates…", systemImage: "scope")
                 }
             }
             .disabled(!vm.isCustomCoords)

@@ -30,6 +30,8 @@ You can install RapidClicker using [WinGet](https://learn.microsoft.com/en-us/wi
 winget install randomguy-2650.RapidClicker
 ```
 
+Once installed, you can launch RapidClicker anytime by running `rapidclicker` in the Terminal or the Run dialog (<kbd>Windows</kbd> <kbd>R</kbd>).
+
 #### Manual installation
 
 Go to the [RapidClicker Releases page](https://github.com/randomguy-2650/RapidClicker/releases), scroll down to the **Assets** section and download the `.zip` file that matches your system architecture (x64 or ARM64).
@@ -50,7 +52,11 @@ You can install RapidClicker using [Homebrew](https://brew.sh) in Terminal:
 brew install --cask randomguy-2650/tap/rapidclicker
 ```
 
-When prompted on first use, grant RapidClicker permission to control your Mac so it can simulate mouse clicks. You can enable this in **System Settings > Privacy & Security > Device Control and Data Access** (or **Accessibility** on macOS 26 and earlier).
+To simulate mouse clicks, grant RapidClicker permission to control your Mac in **System Settings > Privacy & Security**:
+
+- **macOS 27.3 and later:** Open **System & App Protection Override**, click **+** at the bottom, pick **RapidClicker** under **Recently Requested**, click **Override System Protections**, then click **OK** on each item and **Allow System & App Protection Override** (RapidClicker will also guide you through these steps on first use).
+- **macOS 27.0–27.2.1:** When prompted on first use, open **Device Control and Data Access** and enable **RapidClicker**.
+- **macOS 26 and earlier:** When prompted on first use, open **Accessibility** and enable **RapidClicker**.
 
 #### Manual installation
 
@@ -63,13 +69,17 @@ Because RapidClicker is not notarised with an Apple Developer ID, macOS Gatekeep
 1. Try opening **RapidClicker** from your **Applications** folder and dismiss the warning dialog.
 2. Open **System Settings > Privacy & Security**, scroll down to the **Security** section and click **Open Anyway** next to RapidClicker.
 
-Alternatively, you can remove the quarantine attribute directly in Terminal:
+    Alternatively, you can remove the quarantine attribute directly in Terminal:
 
-```bash
-xattr -cr /Applications/RapidClicker.app
-```
+    ```bash
+    xattr -cr /Applications/RapidClicker.app
+    ```
 
-When prompted on first use, grant RapidClicker permission to control your Mac so it can simulate mouse clicks. You can enable this in **System Settings > Privacy & Security > Device Control and Data Access** (or **Accessibility** on macOS 26 and earlier).
+To simulate mouse clicks, grant RapidClicker permission to control your Mac in **System Settings > Privacy & Security**:
+
+- **macOS 27.3 and later:** Open **System & App Protection Override**, click **+** at the bottom, pick **RapidClicker** under **Recently Requested**, click **Override System Protections**, then click **OK** on each item and **Allow System & App Protection Override** (RapidClicker will also guide you through these steps on first use).
+- **macOS 27.0–27.2.1:** When prompted on first use, open **Device Control and Data Access** and enable **RapidClicker**.
+- **macOS 26 and earlier:** When prompted on first use, open **Accessibility** and enable **RapidClicker**.
 
 ## 💻 Supported operating systems
 

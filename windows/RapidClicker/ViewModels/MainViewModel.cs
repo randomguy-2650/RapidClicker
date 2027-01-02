@@ -114,6 +114,22 @@ namespace RapidClicker.ViewModels
         public partial int CoordModeIndex { get; set; } = 0; // 0: Cursor position, 1: Custom coordinates
         public bool IsCustomCoords => CoordModeIndex == 1;
 
+        partial void OnCoordModeIndexChanged(int oldValue, int newValue)
+        {
+            if (newValue < 0)
+            {
+                CoordModeIndex = oldValue >= 0 ? oldValue : 0;
+            }
+        }
+
+        partial void OnClickRepeatIndexChanged(int oldValue, int newValue)
+        {
+            if (newValue < 0)
+            {
+                ClickRepeatIndex = oldValue >= 0 ? oldValue : 0;
+            }
+        }
+
         [ObservableProperty] public partial int MouseButtonIndex { get; set; } = 0; // 0: Left, 1: Right, 2: Middle
         [ObservableProperty] public partial int ClickTypeIndex { get; set; } = 0; // 0: Single, 1: Double
 

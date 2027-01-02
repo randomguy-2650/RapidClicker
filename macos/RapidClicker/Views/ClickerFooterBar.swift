@@ -30,9 +30,9 @@ struct ClickerFooterBar: View {
         }
         .padding(isCompact ? 0 : 12)
         .footerGlassBackground(isEnabled: !isCompact)
-        .padding(.horizontal, 16)
-        .padding(.top, isCompact ? 16 : 0)
-        .padding(.bottom, 16)
+        .padding(.horizontal, 20)
+        .padding(.top, isCompact ? 20 : 0)
+        .padding(.bottom, 20)
     }
 }
 
@@ -52,7 +52,10 @@ extension View {
                 self
                     .background(
                         .regularMaterial,
-                        in: RoundedRectangle(cornerRadius: 12, style: .continuous)
+                        in: RoundedRectangle(
+                            cornerRadius: 12,
+                            style: .continuous
+                        )
                     )
                     .overlay(
                         RoundedRectangle(cornerRadius: 12, style: .continuous)

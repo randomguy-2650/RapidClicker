@@ -8,7 +8,7 @@
     xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
     xmlns:viewModels="using:RapidClicker.ViewModels"
     d:DesignHeight="64"
-    d:DesignWidth="124"
+    d:DesignWidth="136"
     Background="Transparent"
     mc:Ignorable="d">
     <Grid>
@@ -37,26 +37,28 @@
             <TextBlock
                 Grid.Row="0"
                 Grid.Column="0"
-                Style="{StaticResource BodyStrongTextBlockStyle}"
+                Foreground="{ThemeResource TextFillColorSecondaryBrush}"
+                Style="{StaticResource BodyTextBlockStyle}"
                 Text="X" />
             <TextBlock
                 x:Name="XValue"
                 Grid.Row="0"
                 Grid.Column="1"
-                Style="{StaticResource BodyTextBlockStyle}"
+                Style="{StaticResource BodyStrongTextBlockStyle}"
                 Text="{x:Bind ViewModel.X, Mode=OneWay}"
                 Typography.NumeralAlignment="Tabular" />
 
             <TextBlock
                 Grid.Row="1"
                 Grid.Column="0"
-                Style="{StaticResource BodyStrongTextBlockStyle}"
+                Foreground="{ThemeResource TextFillColorSecondaryBrush}"
+                Style="{StaticResource BodyTextBlockStyle}"
                 Text="Y" />
             <TextBlock
                 x:Name="YValue"
                 Grid.Row="1"
                 Grid.Column="1"
-                Style="{StaticResource BodyTextBlockStyle}"
+                Style="{StaticResource BodyStrongTextBlockStyle}"
                 Text="{x:Bind ViewModel.Y, Mode=OneWay}"
                 Typography.NumeralAlignment="Tabular" />
         </Grid>
